@@ -8,20 +8,29 @@
    "name": "Shahkar",
    "price": 1111,
    "reg": 1600,
+   "category": "band",
    "badge": "Best Seller",
-   "desc": "Shahkar \u2014 premium Islamic prayer cap by MM Brothers, Mardan. Neat stitching, comfortable fit for daily wear and prayer. Choose your colour and size; cash on delivery across Pakistan.",
+   "desc": "",
    "colors": [
     {
      "name": "Dark grey",
-     "img": "images/art21-staged-pro.jpg"
+     "img": "images/orig/shahkar-dark-grey.jpg",
+     "extra": [
+      "images/orig/shahkar-dark-grey-2.jpg"
+     ],
+     "stock": null
     },
     {
      "name": "Maroon",
-     "img": "images/art23-staged-pro.jpg"
+     "img": "images/orig/shahkar-maroon.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Dark brown",
-     "img": "images/shahkar-darkbrown-staged-pro.jpg"
+     "img": "images/orig/shahkar-dark-brown.jpg",
+     "extra": [],
+     "stock": null
     }
    ],
    "gallery": [],
@@ -44,6 +53,7 @@
     }
    ],
    "active": true,
+   "inStock": true,
    "placeholderPrice": false
   },
   {
@@ -52,20 +62,33 @@
    "name": "Classic Ribbed",
    "price": 890,
    "reg": 1190,
+   "category": "classic",
    "badge": "",
-   "desc": "Classic Ribbed \u2014 premium Islamic prayer cap by MM Brothers, Mardan. Neat stitching, comfortable fit for daily wear and prayer. Choose your colour and size; cash on delivery across Pakistan.",
+   "desc": "",
    "colors": [
     {
-     "name": "Black",
-     "img": "images/cap02-staged-pro2.jpg"
+     "name": "Cream",
+     "img": "images/orig/classic-ribbed-cream.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Beige/khaki",
-     "img": "images/cap03-staged-pro2.jpg"
+     "img": "images/orig/classic-ribbed-beige-khaki.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Mustard gold",
-     "img": "images/art17-staged-pro.jpg"
+     "img": "images/orig/classic-ribbed-mustard-gold.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "Black",
+     "img": "images/orig/classic-ribbed-black.jpg",
+     "extra": [],
+     "stock": null
     }
    ],
    "gallery": [],
@@ -88,6 +111,7 @@
     }
    ],
    "active": true,
+   "inStock": true,
    "placeholderPrice": false
   },
   {
@@ -96,27 +120,44 @@
    "name": "Tweed Check",
    "price": 1040,
    "reg": 1390,
+   "category": "patterned",
    "badge": "",
-   "desc": "Tweed Check \u2014 premium Islamic prayer cap by MM Brothers, Mardan. Neat stitching, comfortable fit for daily wear and prayer. Choose your colour and size; cash on delivery across Pakistan.",
+   "desc": "",
    "colors": [
     {
      "name": "Grey-black",
-     "img": "images/cap01-staged-pro.jpg"
+     "img": "images/orig/tweed-check-grey-black.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Maroon-brown",
-     "img": "images/art12-staged-pro.jpg"
+     "img": "images/orig/tweed-check-maroon-brown.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "Grey-check",
+     "img": "images/orig/tweed-check-grey-check.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Brown-grey",
-     "img": "images/art19-staged-pro.jpg"
+     "img": "images/orig/tweed-check-brown-grey.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Dark brown-blue",
-     "img": "images/art20-staged-pro.jpg"
+     "img": "images/orig/tweed-check-dark-brown-blue.jpg",
+     "extra": [],
+     "stock": null
     }
    ],
-   "gallery": [],
+   "gallery": [
+    "images/orig/tweed-check-group.jpg"
+   ],
    "sizes": [
     {
      "size": "21",
@@ -136,6 +177,7 @@
     }
    ],
    "active": true,
+   "inStock": true,
    "placeholderPrice": false
   },
   {
@@ -144,31 +186,44 @@
    "name": "Pleated Royal",
    "price": 1111,
    "reg": 1800,
+   "category": "royal",
    "badge": "Premium",
-   "desc": "Pleated Royal \u2014 premium Islamic prayer cap by MM Brothers, Mardan. Neat stitching, comfortable fit for daily wear and prayer. Choose your colour and size; cash on delivery across Pakistan.",
+   "desc": "",
    "colors": [
     {
      "name": "Navy",
-     "img": "images/cap04-staged-pro.jpg"
-    },
-    {
-     "name": "Light beige",
-     "img": "images/cap05-staged-pro.jpg"
-    },
-    {
-     "name": "Dark navy",
-     "img": "images/art26-staged-pro.jpg"
-    },
-    {
-     "name": "Grey",
-     "img": "images/art30-staged-pro.jpg"
+     "img": "images/orig/pleated-royal-navy.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Dark brown",
-     "img": "images/art25-staged-pro2.jpg"
+     "img": "images/orig/pleated-royal-dark-brown.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "Dark navy",
+     "img": "images/orig/pleated-royal-dark-navy.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "Light beige",
+     "img": "images/orig/pleated-royal-light-beige.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "Grey",
+     "img": "images/orig/pleated-royal-grey.jpg",
+     "extra": [],
+     "stock": null
     }
    ],
-   "gallery": [],
+   "gallery": [
+    "images/orig/pleated-royal-group.jpg"
+   ],
    "sizes": [
     {
      "size": "21",
@@ -188,6 +243,7 @@
     }
    ],
    "active": true,
+   "inStock": true,
    "placeholderPrice": false
   },
   {
@@ -196,19 +252,26 @@
    "name": "Diamond Band",
    "price": 950,
    "reg": 1250,
-   "badge": "",
-   "desc": "Diamond Band \u2014 premium Islamic prayer cap by MM Brothers, Mardan. Neat stitching, comfortable fit for daily wear and prayer. Choose your colour and size; cash on delivery across Pakistan.",
+   "category": "band",
+   "badge": "New",
+   "desc": "",
    "colors": [
     {
      "name": "Navy",
-     "img": "images/art28-staged-pro.jpg"
+     "img": "images/orig/diamond-band-navy.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Black",
-     "img": "images/art29-staged-pro.jpg"
+     "img": "images/orig/diamond-band-black.jpg",
+     "extra": [],
+     "stock": null
     }
    ],
-   "gallery": [],
+   "gallery": [
+    "images/orig/diamond-band-group.jpg"
+   ],
    "sizes": [
     {
      "size": "21",
@@ -228,6 +291,7 @@
     }
    ],
    "active": true,
+   "inStock": true,
    "placeholderPrice": false
   },
   {
@@ -236,23 +300,32 @@
    "name": "Centre Stripe",
    "price": 890,
    "reg": 1190,
+   "category": "band",
    "badge": "",
-   "desc": "Centre Stripe \u2014 premium Islamic prayer cap by MM Brothers, Mardan. Neat stitching, comfortable fit for daily wear and prayer. Choose your colour and size; cash on delivery across Pakistan.",
+   "desc": "",
    "colors": [
     {
-     "name": "Black",
-     "img": "images/cap07-staged-pro.jpg"
+     "name": "Dark brown",
+     "img": "images/orig/centre-stripe-dark-brown.jpg",
+     "extra": [],
+     "stock": null
     },
     {
-     "name": "Dark brown",
-     "img": "images/art31-staged-pro.jpg"
+     "name": "Black",
+     "img": "images/orig/centre-stripe-black.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Navy",
-     "img": "images/cs-navy-staged-pro.jpg"
+     "img": "images/orig/centre-stripe-navy.jpg",
+     "extra": [],
+     "stock": null
     }
    ],
-   "gallery": [],
+   "gallery": [
+    "images/orig/centre-stripe-group.jpg"
+   ],
    "sizes": [
     {
      "size": "21",
@@ -272,6 +345,7 @@
     }
    ],
    "active": true,
+   "inStock": true,
    "placeholderPrice": false
   },
   {
@@ -280,27 +354,34 @@
    "name": "Quilted Diamond",
    "price": 1040,
    "reg": 1390,
+   "category": "quilted",
    "badge": "",
-   "desc": "Quilted Diamond \u2014 premium Islamic prayer cap by MM Brothers, Mardan. Neat stitching, comfortable fit for daily wear and prayer. Choose your colour and size; cash on delivery across Pakistan.",
+   "desc": "",
    "colors": [
     {
-     "name": "Beige",
-     "img": "images/cap10-staged-pro.jpg"
-    },
-    {
      "name": "Black",
-     "img": "images/qd-black-staged-pro.jpg"
+     "img": "images/orig/quilted-diamond-black.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Dark brown",
-     "img": "images/qd-darkbrown-staged-pro.jpg"
+     "img": "images/orig/quilted-diamond-dark-brown.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Light grey",
-     "img": "images/qd-lightgrey-staged-pro.jpg"
+     "img": "images/orig/quilted-diamond-light-grey.jpg",
+     "extra": [
+      "images/orig/quilted-diamond-light-grey-2.jpg"
+     ],
+     "stock": null
     }
    ],
-   "gallery": [],
+   "gallery": [
+    "images/orig/quilted-diamond-group.jpg"
+   ],
    "sizes": [
     {
      "size": "21",
@@ -320,6 +401,7 @@
     }
    ],
    "active": true,
+   "inStock": true,
    "placeholderPrice": false
   },
   {
@@ -328,31 +410,46 @@
    "name": "Royal Embroidered",
    "price": 1490,
    "reg": 1990,
-   "badge": "Premium",
-   "desc": "Royal Embroidered \u2014 premium Islamic prayer cap by MM Brothers, Mardan. Neat stitching, comfortable fit for daily wear and prayer. Choose your colour and size; cash on delivery across Pakistan.",
+   "category": "embroidered",
+   "badge": "Best Seller",
+   "desc": "",
    "colors": [
     {
-     "name": "Dark brown",
-     "img": "images/cap08-staged-pro.jpg"
+     "name": "White-gold",
+     "img": "images/orig/royal-embroidered-white-gold.jpg",
+     "extra": [],
+     "stock": null
     },
     {
-     "name": "White-gold",
-     "img": "images/re-whitegold-staged-pro.jpg"
+     "name": "Dark brown",
+     "img": "images/orig/royal-embroidered-dark-brown.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Black-silver",
-     "img": "images/re-blacksilver-staged-pro.jpg"
+     "img": "images/orig/royal-embroidered-black-silver.jpg",
+     "extra": [
+      "images/orig/royal-embroidered-black-silver-2.jpg"
+     ],
+     "stock": null
     },
     {
      "name": "Beige-brown",
-     "img": "images/re-beigebrown-staged-pro.jpg"
+     "img": "images/orig/royal-embroidered-beige-brown.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Light grey",
-     "img": "images/re-lightgrey-staged-pro.jpg"
+     "img": "images/orig/royal-embroidered-light-grey.jpg",
+     "extra": [],
+     "stock": null
     }
    ],
-   "gallery": [],
+   "gallery": [
+    "images/orig/royal-embroidered-group.jpg"
+   ],
    "sizes": [
     {
      "size": "21",
@@ -372,6 +469,7 @@
     }
    ],
    "active": true,
+   "inStock": true,
    "placeholderPrice": false
   },
   {
@@ -380,16 +478,21 @@
    "name": "White Band",
    "price": 680,
    "reg": 850,
-   "badge": "",
-   "desc": "White Band \u2014 premium Islamic prayer cap by MM Brothers, Mardan. Neat stitching, comfortable fit for daily wear and prayer. Choose your colour and size; cash on delivery across Pakistan.",
+   "category": "band",
+   "badge": "New",
+   "desc": "",
    "colors": [
     {
      "name": "Black",
-     "img": "images/cap06-staged-pro2.jpg"
+     "img": "images/orig/white-band-black.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Navy",
-     "img": "images/wb-navy-staged-pro.jpg"
+     "img": "images/orig/white-band-navy.jpg",
+     "extra": [],
+     "stock": null
     }
    ],
    "gallery": [],
@@ -412,6 +515,7 @@
     }
    ],
    "active": true,
+   "inStock": true,
    "placeholderPrice": false
   },
   {
@@ -420,27 +524,38 @@
    "name": "Smooth Classic",
    "price": 650,
    "reg": 850,
-   "badge": "",
-   "desc": "Smooth Classic \u2014 premium Islamic prayer cap by MM Brothers, Mardan. Neat stitching, comfortable fit for daily wear and prayer. Choose your colour and size; cash on delivery across Pakistan.",
+   "category": "classic",
+   "badge": "New",
+   "desc": "",
    "colors": [
     {
      "name": "Brown",
-     "img": "images/sc-brown-staged-pro.jpg"
+     "img": "images/orig/smooth-classic-brown.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "White",
-     "img": "images/sc-white-staged-pro.jpg"
+     "img": "images/orig/smooth-classic-white.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Black",
-     "img": "images/sc-black-staged-pro.jpg"
+     "img": "images/orig/smooth-classic-black.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Navy",
-     "img": "images/sc-navy-staged-pro.jpg"
+     "img": "images/orig/smooth-classic-navy.jpg",
+     "extra": [],
+     "stock": null
     }
    ],
-   "gallery": [],
+   "gallery": [
+    "images/orig/smooth-classic-group.jpg"
+   ],
    "sizes": [
     {
      "size": "21",
@@ -460,6 +575,7 @@
     }
    ],
    "active": true,
+   "inStock": true,
    "placeholderPrice": false
   },
   {
@@ -468,12 +584,33 @@
    "name": "Zigzag",
    "price": 890,
    "reg": 1190,
+   "category": "patterned",
    "badge": "",
-   "desc": "Zigzag \u2014 premium Islamic prayer cap by MM Brothers, Mardan. Neat stitching, comfortable fit for daily wear and prayer. Choose your colour and size; cash on delivery across Pakistan.",
+   "desc": "",
    "colors": [
     {
+     "name": "White",
+     "img": "images/orig/zigzag-white.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "Beige",
+     "img": "images/orig/zigzag-beige.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
      "name": "Black",
-     "img": "images/cap09-staged-pro.jpg"
+     "img": "images/orig/zigzag-black.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "Dark navy/black",
+     "img": "images/orig/zigzag-dark-navy-black.jpg",
+     "extra": [],
+     "stock": null
     }
    ],
    "gallery": [],
@@ -496,40 +633,320 @@
     }
    ],
    "active": true,
+   "inStock": true,
    "placeholderPrice": false
   },
   {
    "id": 12,
    "code": "MM-12",
-   "name": "Buraq Cap",
-   "price": 890,
-   "reg": 1190,
+   "name": "Geometric",
+   "price": 1120,
+   "reg": 1490,
+   "category": "patterned",
    "badge": "New",
-   "desc": "Buraq Cap \u2014 premium Islamic prayer cap by MM Brothers, Mardan. Neat stitching, comfortable fit for daily wear and prayer. Choose your colour and size; cash on delivery across Pakistan.",
+   "desc": "",
    "colors": [
     {
-     "name": "Mendi green",
-     "img": "images/buraq-mendi-green.jpg"
+     "name": "Black",
+     "img": "images/orig/geometric-black.jpg",
+     "extra": [
+      "images/orig/geometric-black-2.jpg"
+     ],
+     "stock": null
+    },
+    {
+     "name": "Dark navy",
+     "img": "images/orig/geometric-dark-navy.jpg",
+     "extra": [
+      "images/orig/geometric-dark-navy-2.jpg"
+     ],
+     "stock": null
     },
     {
      "name": "White",
-     "img": "images/buraq-white.jpg"
+     "img": "images/orig/geometric-white.jpg",
+     "extra": [
+      "images/orig/geometric-white-2.jpg"
+     ],
+     "stock": null
+    },
+    {
+     "name": "Brown",
+     "img": "images/orig/geometric-brown.jpg",
+     "extra": [
+      "images/orig/geometric-brown-2.jpg"
+     ],
+     "stock": null
+    },
+    {
+     "name": "Beige",
+     "img": "images/orig/geometric-beige.jpg",
+     "extra": [
+      "images/orig/geometric-beige-2.jpg"
+     ],
+     "stock": null
+    },
+    {
+     "name": "Dark brown",
+     "img": "images/orig/geometric-dark-brown.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "Grey",
+     "img": "images/orig/geometric-grey.jpg",
+     "extra": [],
+     "stock": null
+    }
+   ],
+   "gallery": [
+    "images/orig/geometric-group.jpg"
+   ],
+   "sizes": [
+    {
+     "size": "21",
+     "stock": 50
+    },
+    {
+     "size": "22",
+     "stock": 50
+    },
+    {
+     "size": "22.5",
+     "stock": 50
+    },
+    {
+     "size": "23",
+     "stock": 50
+    }
+   ],
+   "active": true,
+   "inStock": true,
+   "placeholderPrice": false
+  },
+  {
+   "id": 13,
+   "code": "MM-13",
+   "name": "Quilted Top",
+   "price": 1040,
+   "reg": 1390,
+   "category": "quilted",
+   "badge": "New",
+   "desc": "",
+   "colors": [
+    {
+     "name": "Dark navy",
+     "img": "images/orig/quilted-top-dark-navy.jpg",
+     "extra": [
+      "images/orig/quilted-top-dark-navy-2.jpg"
+     ],
+     "stock": null
+    },
+    {
+     "name": "Mustard gold",
+     "img": "images/orig/quilted-top-mustard-gold.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "White",
+     "img": "images/orig/quilted-top-white.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "Dark brown",
+     "img": "images/orig/quilted-top-dark-brown.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "Grey",
+     "img": "images/orig/quilted-top-grey.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Black",
-     "img": "images/buraq-black.jpg"
+     "img": "images/orig/quilted-top-black.jpg",
+     "extra": [],
+     "stock": null
+    }
+   ],
+   "gallery": [
+    "images/orig/quilted-top-group.jpg"
+   ],
+   "sizes": [
+    {
+     "size": "21",
+     "stock": 50
+    },
+    {
+     "size": "22",
+     "stock": 50
+    },
+    {
+     "size": "22.5",
+     "stock": 50
+    },
+    {
+     "size": "23",
+     "stock": 50
+    }
+   ],
+   "active": true,
+   "inStock": true,
+   "placeholderPrice": false
+  },
+  {
+   "id": 14,
+   "code": "MM-14",
+   "name": "Wave",
+   "price": 890,
+   "reg": 1190,
+   "category": "patterned",
+   "badge": "New",
+   "desc": "",
+   "colors": [
+    {
+     "name": "Navy",
+     "img": "images/orig/wave-navy.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "Black",
+     "img": "images/orig/wave-black.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "Light grey",
+     "img": "images/orig/wave-light-grey.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "Beige/gold",
+     "img": "images/orig/wave-beige-gold.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "Brown",
+     "img": "images/orig/wave-brown.jpg",
+     "extra": [],
+     "stock": null
+    }
+   ],
+   "gallery": [],
+   "sizes": [
+    {
+     "size": "21",
+     "stock": 50
+    },
+    {
+     "size": "22",
+     "stock": 50
+    },
+    {
+     "size": "22.5",
+     "stock": 50
+    },
+    {
+     "size": "23",
+     "stock": 50
+    }
+   ],
+   "active": true,
+   "inStock": true,
+   "placeholderPrice": false
+  },
+  {
+   "id": 15,
+   "code": "MM-16",
+   "name": "Fine Zigzag",
+   "price": 890,
+   "reg": 1190,
+   "category": "patterned",
+   "badge": "New",
+   "desc": "",
+   "colors": [
+    {
+     "name": "Dark grey",
+     "img": "images/orig/fine-zigzag-dark-grey.jpg",
+     "extra": [],
+     "stock": null
+    }
+   ],
+   "gallery": [],
+   "sizes": [
+    {
+     "size": "21",
+     "stock": 50
+    },
+    {
+     "size": "22",
+     "stock": 50
+    },
+    {
+     "size": "22.5",
+     "stock": 50
+    },
+    {
+     "size": "23",
+     "stock": 50
+    }
+   ],
+   "active": true,
+   "inStock": true,
+   "placeholderPrice": true
+  },
+  {
+   "id": 16,
+   "code": "MM-17",
+   "name": "Buraq Cap",
+   "price": 890,
+   "reg": 1190,
+   "category": "royal",
+   "badge": "New",
+   "desc": "",
+   "colors": [
+    {
+     "name": "Mendi green",
+     "img": "images/buraq-mendi-green.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "White",
+     "img": "images/buraq-white.jpg",
+     "extra": [],
+     "stock": null
+    },
+    {
+     "name": "Black",
+     "img": "images/buraq-black.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Silver gray",
-     "img": "images/buraq-silver-gray.jpg"
+     "img": "images/buraq-silver-gray.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Blue",
-     "img": "images/buraq-blue.jpg"
+     "img": "images/buraq-blue.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Skin",
-     "img": "images/buraq-skin.jpg"
+     "img": "images/buraq-skin.jpg",
+     "extra": [],
+     "stock": null
     }
    ],
    "gallery": [
@@ -554,36 +971,48 @@
     }
    ],
    "active": true,
+   "inStock": true,
    "placeholderPrice": true
   },
   {
-   "id": 13,
-   "code": "MM-13",
+   "id": 17,
+   "code": "MM-18",
    "name": "Nishat Cap",
    "price": 890,
    "reg": 1190,
+   "category": "band",
    "badge": "New",
-   "desc": "Nishat Cap \u2014 premium Islamic prayer cap by MM Brothers, Mardan. Neat stitching, comfortable fit for daily wear and prayer. Choose your colour and size; cash on delivery across Pakistan.",
+   "desc": "",
    "colors": [
     {
      "name": "Navy",
-     "img": "images/nishat-navy.jpg"
+     "img": "images/nishat-navy.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Mendi",
-     "img": "images/nishat-mendi.jpg"
+     "img": "images/nishat-mendi.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Chocolate brown",
-     "img": "images/nishat-chocolate-brown.jpg"
+     "img": "images/nishat-chocolate-brown.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Black",
-     "img": "images/nishat-black.jpg"
+     "img": "images/nishat-black.jpg",
+     "extra": [],
+     "stock": null
     },
     {
      "name": "Grey",
-     "img": "images/nishat-grey.jpg"
+     "img": "images/nishat-grey.jpg",
+     "extra": [],
+     "stock": null
     }
    ],
    "gallery": [
@@ -608,6 +1037,7 @@
     }
    ],
    "active": true,
+   "inStock": true,
    "placeholderPrice": true
   }
  ]
