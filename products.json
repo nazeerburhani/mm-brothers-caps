@@ -617,23 +617,23 @@
    "sizes": [
     {
      "size": "21",
-     "stock": 50
+     "stock": 0
     },
     {
      "size": "22",
-     "stock": 50
+     "stock": 0
     },
     {
      "size": "22.5",
-     "stock": 50
+     "stock": 0
     },
     {
      "size": "23",
-     "stock": 50
+     "stock": 0
     }
    ],
    "active": true,
-   "inStock": true,
+   "inStock": false,
    "placeholderPrice": false
   },
   {
