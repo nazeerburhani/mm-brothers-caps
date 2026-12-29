@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin — MM Brothers Islamic Caps</title>
+<link rel="icon" href="../images/logo.jpg">
+<style>
+:root{--red:#8f1010;--gold:#b8913a;--cream:#faf5ea;--ink:#211a12;--ink2:#5c5245;--line:#e8dfca}
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,sans-serif;background:var(--cream);color:var(--ink);padding:18px}
+.wrap{max-width:980px;margin:auto}h1{font-size:24px;margin-bottom:4px}h2{font-size:19px;margin:22px 0 10px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:16px}
+label{display:block;font-weight:700;font-size:13px;margin:12px 0 5px}
+input,select,textarea{width:100%;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;font-size:15px;background:#fff}
+.btn{border:0;border-radius:999px;padding:11px 20px;font-weight:800;cursor:pointer;font-size:14px}
+.red{background:var(--red);color:#fff}.dark{background:var(--ink);color:#fff}.gold{background:var(--gold);color:#fff}.ghost{background:#fff;border:1.5px solid var(--line)}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+td img{width:48px;height:48px;object-fit:cover;border-radius:9px}
+.mut{color:var(--ink2);font-size:13px;line-height:1.55}.err{color:var(--red);font-weight:700}.ok{color:#1c6b34;font-weight:700}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+.colorrow{display:flex;gap:10px;align-items:center;margin-top:10px}.colorrow img{width:56px;height:56px;object-fit:cover;border-radius:10px}
+.colorrow input[type=text]{flex:1}.tabs{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+</style></head><body><div class="wrap">
+<h1>MM Brothers Islamic Caps — Admin</h1>
+<p class="mut">Yahan se product add / edit / delete karein, photo upload karein — photo seedha website par aa jayegi (1–2 minute mein live).</p>
+<div id="login" class="panel">
+ <label>Admin password</label><input type="password" id="pw" autocomplete="current-password">
+ <label>GitHub token (sirf pehli dafa — is browser mein save ho jata hai)</label>
+ <input type="password" id="tok" placeholder="github_pat_...">
+ <p class="mut" style="margin-top:10px">Token banane ka tareeqa: github.com → Settings → Developer settings → Fine-grained tokens → Generate new token → Repository access: <b>Only select repositories → mm-brothers-caps</b> → Permissions: <b>Contents: Read and write</b> → Generate. Token yahan paste karein.</p>
+ <br><button class="btn red" onclick="doLogin()">Login</button> <span id="loginmsg"></span>
+</div>
+<div id="panel" style="display:none">
+ <div class="tabs">
+  <button class="btn dark" onclick="showTab('products')">Products</button>
+  <button class="btn ghost" onclick="showTab('orders')">Orders</button>
+  <button class="btn ghost" onclick="logout()">Logout</button>
+  <a href="../" style="margin-left:auto"><button class="btn gold">View Website</button></a>
+ </div>
+ <div id="tab-products">
+  <div class="panel"><h2 style="margin-top:0">Products (<span id="pcount"></span>)</h2>
+  <div id="plist">Loading…</div>
+  <br><button class="btn red" onclick="editProduct(null)">+ Add New Product</button></div>
+  <div class="panel" id="editor" style="display:none"></div>
+ </div>
+ <div id="tab-orders" style="display:none">
+  <div class="panel"><h2 style="margin-top:0">Orders (is device par)</h2><div id="olist"></div>
+  <p class="mut">Note: abhi orders customer ke device par save hote hain. Central order system (sab orders yahan) ke liye backend chahiye — Vercel/Cloudflare account theek hote hi lag jayega.</p></div>
+ </div>
+</div></div>
+<script>
+const REPO="nazeerburhani/mm-brothers-caps";
+const ADMIN_HASH="b7539f15d5ac769f97b65d3307b41960825dc761ee7336ccd12bae2e583195e7";
+let DB=null, sha=null, editing=null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+async function sha256(t){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));
+ return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
+function token(){return localStorage.getItem("mmb_gh_token")||""}
+async function gh(method,path,body){
+ const r=await fetch("https://api.github.com/repos/"+REPO+path,{method,
+  headers:{Authorization:"Bearer "+token(),Accept:"application/vnd.github+json","Content-Type":"application/json"},
+  body:body?JSON.stringify(body):undefined});
+ if(!r.ok)throw new Error("GitHub "+r.status+": "+(await r.text()).slice(0,200));
+ return r.status===204?{}:r.json();
+}
+async function doLogin(){
+ const pw=$("#pw").value, tk=$("#tok").value.trim();
+ if(await sha256(pw)!==ADMIN_HASH){$("#loginmsg").innerHTML='<span class="err">Ghalat password.</span>';return}
+ if(tk)localStorage.setItem("mmb_gh_token",tk);
+ if(!token()){$("#loginmsg").innerHTML='<span class="err">GitHub token bhi chahiye (photo/product live karne ke liye).</span>';return}
+ sessionStorage.setItem("mmb_admin","1");showPanel();
+}
+function logout(){sessionStorage.removeItem("mmb_admin");location.reload()}
+function showTab(t){$("#tab-products").style.display=t==="products"?"":"none";$("#tab-orders").style.display=t==="orders"?"":"none";if(t==="orders")renderOrders()}
+async function showPanel(){
+ $("#login").style.display="none";$("#panel").style.display="";
+ try{const f=await gh("GET","/contents/products.json");sha=f.sha;
+  DB=JSON.parse(decodeURIComponent(escape(atob(f.content.replace(/\n/g,"")))));renderList();}
+ catch(e){$("#plist").innerHTML='<span class="err">'+esc(e.message)+'</span><p class="mut">Token check karein — Contents: Read and write permission honi chahiye.</p>'}
+}
+function renderList(){
+ $("#pcount").textContent=DB.products.length;
+ $("#plist").innerHTML="<table><tr><th></th><th>Product</th><th>Price</th><th>Colours</th><th></th></tr>"+
+ DB.products.map((p,i)=>`<tr><td><img src="../${esc((p.colors[0]||{}).img||"images/logo.jpg")}"></td>
+ <td><b>${esc(p.name)}</b> <span class="mut">${esc(p.code)}${p.placeholderPrice?' · <b style="color:#8f1010">placeholder price</b>':""}</span></td>
+ <td>Rs ${Number(p.price).toLocaleString()} <span class="mut"><s>${Number(p.reg).toLocaleString()}</s></span></td>
+ <td>${p.colors.length}</td>
+ <td><button class="btn ghost" onclick="editProduct(${i})">Edit</button>
+ <button class="btn ghost" onclick="delProduct(${i})">Delete</button></td></tr>`).join("")+"</table>";
+}
+function editProduct(i){
+ editing=i===null?{id:Math.max(0,...DB.products.map(p=>p.id))+1,code:"MM-"+String(Math.max(0,...DB.products.map(p=>p.id))+1).padStart(2,"0"),
+  name:"",price:890,reg:1190,badge:"",desc:"",colors:[{name:"",img:""}],gallery:[],
+  sizes:["21","22","22.5","23"].map(s=>({size:s,stock:50})),active:true}:JSON.parse(JSON.stringify(DB.products[i]));
+ editing._idx=i;renderEditor();
+}
+function renderEditor(){
+ const p=editing,ed=$("#editor");ed.style.display="";
+ ed.innerHTML=`<h2 style="margin-top:0">${p._idx===null?"Add Product":"Edit — "+esc(p.name)}</h2>
+ <div class="grid2"><div><label>Product name</label><input id="e_name" value="${esc(p.name)}"></div>
+ <div><label>Badge (optional)</label><input id="e_badge" value="${esc(p.badge||"")}" placeholder="New / Best Seller / Premium"></div>
+ <div><label>Sale price (Rs)</label><input id="e_price" type="number" value="${p.price}"></div>
+ <div><label>Old price (Rs)</label><input id="e_reg" type="number" value="${p.reg}"></div></div>
+ <label>Description</label><textarea id="e_desc" rows="3">${esc(p.desc||"")}</textarea>
+ <label>Colours — har colour ki apni photo</label>
+ <div id="e_colors">${p.colors.map((c,x)=>colorRow(c,x)).join("")}</div>
+ <br><button class="btn ghost" onclick="addColor()">+ Add Colour</button>
+ <label>Sizes &amp; stock</label>
+ <div id="e_sizes">${p.sizes.map((s,x)=>`<div class="colorrow"><input type="text" value="${esc(s.size)}" id="sz_${x}" style="max-width:110px">
+ <input type="number" value="${s.stock}" id="st_${x}" style="max-width:130px"><span class="mut">stock</span></div>`).join("")}</div>
+ <br><button class="btn red" onclick="saveProduct()">Save &amp; Publish Live</button>
+ <button class="btn ghost" onclick="document.getElementById('editor').style.display='none'">Cancel</button>
+ <span id="savemsg"></span>`;
+ ed.scrollIntoView({behavior:"smooth"});
+}
+function colorRow(c,x){
+ return `<div class="colorrow"><img src="${c.img?("../"+esc(c.img)):"../images/logo.jpg"}" id="cimg_${x}">
+ <input type="text" id="cname_${x}" value="${esc(c.name)}" placeholder="Colour name">
+ <input type="file" accept="image/*" id="cfile_${x}" style="max-width:230px">
+ <button class="btn ghost" onclick="rmColor(${x})">✕</button></div>`;
+}
+function collect(){
+ const p=editing;
+ p.name=$("#e_name").value.trim();p.badge=$("#e_badge").value.trim();
+ p.price=+$("#e_price").value;p.reg=+$("#e_reg").value;p.desc=$("#e_desc").value.trim();
+ p.colors=p.colors.map((c,x)=>({name:$("#cname_"+x).value.trim(),img:c.img}));
+ p.sizes=p.sizes.map((s,x)=>({size:$("#sz_"+x).value.trim(),stock:+$("#st_"+x).value}));
+ return p;
+}
+function addColor(){collect();editing.colors.push({name:"",img:""});renderEditor()}
+function rmColor(x){collect();editing.colors.splice(x,1);renderEditor()}
+async function uploadPhoto(file,slug){
+ const buf=await file.arrayBuffer();let bin="";const bytes=new Uint8Array(buf);
+ for(let i=0;i<bytes.length;i+=8192)bin+=String.fromCharCode(...bytes.subarray(i,i+8192));
+ const path="images/uploads/"+slug+"-"+Date.now()+".jpg";
+ await gh("PUT","/contents/"+path,{message:"Admin photo upload: "+slug,content:btoa(bin)});
+ return path;
+}
+async function saveProduct(){
+ const p=collect(),msg=$("#savemsg");
+ if(!p.name){msg.innerHTML='<span class="err">Naam likhein.</span>';return}
+ msg.textContent="Saving…";
+ try{
+  for(let x=0;x<p.colors.length;x++){
+   const f=$("#cfile_"+x).files[0];
+   if(f){msg.textContent="Photo upload ho rahi hai ("+p.colors[x].name+")…";
+    p.colors[x].img=await uploadPhoto(f,(p.code+"-"+p.colors[x].name).toLowerCase().replace(/[^a-z0-9]+/g,"-"));}
+  }
+  p.colors=p.colors.filter(c=>c.name&&c.img);
+  if(!p.colors.length){msg.innerHTML='<span class="err">Kam az kam ek colour photo ke saath chahiye.</span>';return}
+  delete p.placeholderPrice;
+  const idx=p._idx;delete p._idx;
+  if(idx===null)DB.products.push(p);else DB.products[idx]=p;
+  const content=btoa(unescape(encodeURIComponent(JSON.stringify(DB,null,1))));
+  const r=await gh("PUT","/contents/products.json",{message:"Admin: save "+p.name,content,sha});
+  sha=r.content.sha;renderList();
+  msg.innerHTML='<span class="ok">Save ho gaya ✓ Website par 1–2 minute mein live ho jayega.</span>';
+ }catch(e){msg.innerHTML='<span class="err">'+esc(e.message)+'</span>'}
+}
+async function delProduct(i){
+ if(!confirm(DB.products[i].name+" delete kar dein?"))return;
+ DB.products.splice(i,1);
+ const content=btoa(unescape(encodeURIComponent(JSON.stringify(DB,null,1))));
+ const r=await gh("PUT","/contents/products.json",{message:"Admin: delete product",content,sha});
+ sha=r.content.sha;renderList();
+}
+function renderOrders(){
+ const o=JSON.parse(localStorage.getItem("mmb_orders")||"[]");
+ $("#olist").innerHTML=o.length?"<table><tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th></tr>"+
+ o.map((x,i)=>`<tr><td><b>${esc(x.number)}</b><br><span class="mut">${esc(x.at.slice(0,10))}</span></td>
+ <td>${esc(x.name)}<br>${esc(x.phone)}<br><span class="mut">${esc(x.city)}</span></td>
+ <td>${x.items.map(it=>esc(it.name)+" ("+esc(it.color)+", "+esc(it.size)+") × "+it.qty).join("<br>")}</td>
+ <td>Rs ${Number(x.total).toLocaleString()}</td>
+ <td><select onchange="setStatus(${i},this.value)">${["Pending","Confirmed","Dispatched","Delivered","Cancelled"].map(s=>`<option ${s===x.status?"selected":""}>${s}</option>`).join("")}</select></td></tr>`).join("")+"</table>"
+ :'<p class="mut">Abhi koi order nahi.</p>';
+}
+function setStatus(i,v){const o=JSON.parse(localStorage.getItem("mmb_orders")||"[]");o[i].status=v;localStorage.setItem("mmb_orders",JSON.stringify(o))}
+if(sessionStorage.getItem("mmb_admin")==="1"&&token())showPanel();
+</script></body></html>

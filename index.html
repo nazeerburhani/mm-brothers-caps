@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MM Brothers Islamic Caps — Premium Prayer Caps, Mardan</title>
+<meta name="description" content="MM Brothers Islamic Caps, Mardan. Premium prayer caps in many designs and colours. Cash on delivery across Pakistan.">
+<link rel="icon" href="images/logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#8f1010;--gold:#b8913a;--cream:#faf5ea;--ink:#211a12;--ink2:#5c5245;--line:#e8dfca;--card:#fff}
+*{box-sizing:border-box;margin:0}body{font-family:Archivo,system-ui,sans-serif;background:var(--cream);color:var(--ink)}
+a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:1px solid var(--line)}
+.hbar{max-width:1180px;margin:auto;display:flex;align-items:center;gap:14px;padding:10px 16px}
+.hbar img{width:46px;height:46px;border-radius:10px;object-fit:cover}
+.brand{font-family:"Playfair Display",serif;font-size:21px;font-weight:700;line-height:1.05}
+.brand small{display:block;font-family:Archivo;font-size:11px;letter-spacing:.18em;color:var(--gold);font-weight:700}
+nav{margin-left:auto;display:flex;gap:16px;font-weight:600;font-size:14px;align-items:center}
+.cartbtn{background:var(--red);color:#fff;border:0;border-radius:999px;padding:9px 16px;font-weight:700}
+main{max-width:1180px;margin:auto;padding:0 16px 90px}
+.hero{display:flex;gap:26px;align-items:center;padding:38px 0 26px;flex-wrap:wrap}
+.hero img{width:150px;height:150px;border-radius:22px;object-fit:cover;box-shadow:0 18px 40px rgba(143,16,16,.22)}
+.hero h1{font-family:"Playfair Display",serif;font-size:clamp(30px,5vw,48px);line-height:1.08}
+.hero p{color:var(--ink2);margin-top:10px;max-width:560px;line-height:1.55}
+.hero .cta{margin-top:16px;background:var(--red);color:#fff;border:0;padding:13px 24px;border-radius:999px;font-weight:800;font-size:15px}
+h2.sec{font-family:"Playfair Display",serif;font-size:28px;margin:26px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 6px 20px rgba(60,40,10,.06)}
+.card .ph{position:relative;aspect-ratio:1;background:#f3ecdc}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;top:8px;left:8px;background:var(--gold);color:#fff;font-size:11px;font-weight:800;padding:4px 9px;border-radius:999px}
+.save{position:absolute;top:8px;right:8px;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:4px 9px;border-radius:999px}
+.card .bd{padding:11px 12px 13px}
+.card .nm{font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pricerow{display:flex;gap:8px;align-items:baseline;margin:5px 0 10px;white-space:nowrap}
+.price{font-weight:800;color:var(--red)} .reg{color:var(--ink2);text-decoration:line-through;font-size:13px}
+.addpill{background:var(--ink);color:#fff;border:0;border-radius:999px;padding:8px 16px;font-weight:700;font-size:13px}
+.pwrap{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding-top:26px}
+@media(max-width:760px){.pwrap{grid-template-columns:1fr}.grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr))}}
+.pimg{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#f3ecdc}
+.pimg img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.thumbs{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.thumbs img{width:64px;height:64px;object-fit:cover;border-radius:12px;border:2px solid transparent;cursor:pointer}
+.thumbs img.on{border-color:var(--gold)}
+.ptitle{font-family:"Playfair Display",serif;font-size:34px}
+.pprice{font-size:26px;font-weight:800;color:var(--red);margin:10px 0 2px}
+.saving{color:#1c6b34;font-weight:700;font-size:14px}
+.lbl{font-weight:700;margin:18px 0 8px;font-size:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 15px;font-weight:600;font-size:14px}
+.chip.on{border-color:var(--gold);background:#f7ecd2}
+.chip:disabled{opacity:.4;text-decoration:line-through}
+.qty{display:inline-flex;align-items:center;gap:14px;border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;background:#fff;font-weight:800}
+.qty button{border:0;background:none;font-size:18px;font-weight:800}
+.btnrow{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.btn{border:0;border-radius:999px;padding:14px 26px;font-weight:800;font-size:15px}
+.btn.dark{background:var(--ink);color:#fff}.btn.red{background:var(--red);color:#fff}.btn.gold{background:var(--gold);color:#fff}
+.rows{margin-top:22px;border-top:1px solid var(--line)}
+.row{display:flex;justify-content:space-between;padding:12px 2px;border-bottom:1px solid var(--line);font-size:14px}
+.row b{font-weight:700}.row span{color:var(--ink2)}
+details{border-bottom:1px solid var(--line);padding:14px 2px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--ink2);line-height:1.6;margin-top:8px;font-size:14px}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff8ea;border-top:1px solid var(--gold);transform:translateY(110%);transition:transform .25s}
+.stickybar.show{transform:none}
+.sb-in{max-width:1180px;margin:auto;display:flex;align-items:center;gap:12px;padding:9px 16px}
+.sb-in img{width:46px;height:46px;border-radius:10px;object-fit:cover}
+.sb-in .nm{font-weight:700;font-size:14px}.sb-in .pr{color:var(--red);font-weight:800;font-size:14px}
+.sb-in .sp{flex:1}.sb-in .btn{padding:10px 18px;font-size:14px}
+footer{background:#241a10;color:#e9dfc9;margin-top:50px}
+.foot{max-width:1180px;margin:auto;padding:34px 16px;display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.foot img{width:58px;height:58px;border-radius:12px}
+form .f{margin-bottom:14px}label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font-family:inherit;font-size:15px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:24px}
+.lineitem{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}
+.lineitem img{width:70px;height:70px;border-radius:12px;object-fit:cover}
+.mut{color:var(--ink2);font-size:14px}.err{color:var(--red);font-weight:700}.ok{color:#1c6b34;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.small{font-size:12px}.toast{position:fixed;bottom:86px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:99;display:none}
+</style></head><body>
+<header><div class="hbar">
+<a href="#/" style="display:flex;gap:12px;align-items:center"><img src="images/logo.jpg" alt="MM Brothers">
+<span class="brand">MM Brothers<small>ISLAMIC CAPS · MARDAN</small></span></a>
+<nav><a href="#/">Shop</a><a href="#/track">Track Order</a><button class="cartbtn" onclick="location.hash='#/cart'">Cart (<span id="cartn">0</span>)</button></nav>
+</div></header>
+<main id="app"><p style="padding:40px 0">Loading caps…</p></main>
+<footer><div class="foot"><img src="images/logo.jpg" alt="">
+<div><b style="font-family:'Playfair Display',serif;font-size:20px">MM Brothers Islamic Caps</b>
+<div class="mut" style="color:#cbbd9d">Mardan · Cash on delivery across Pakistan</div></div>
+<div style="margin-left:auto" class="small"><a href="#/track">Track your order</a> · <a href="#/admin">Admin</a></div>
+</div></footer>
+<div class="stickybar" id="stickybar"></div><div class="toast" id="toast"></div>
+<script>
+const REPO="nazeerburhani/mm-brothers-caps";
+const ADMIN_HASH="b7539f15d5ac769f97b65d3307b41960825dc761ee7336ccd12bae2e583195e7";
+let DB={products:[]}, cart=JSON.parse(localStorage.getItem("mmb_cart")||"[]");
+const $=s=>document.querySelector(s), app=$("#app");
+const fmt=n=>"Rs "+Number(n).toLocaleString("en-PK");
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function toast(m){const t=$("#toast");t.textContent=m;t.style.display="block";setTimeout(()=>t.style.display="none",2400)}
+function cartCount(){$("#cartn").textContent=cart.reduce((a,i)=>a+i.qty,0)}
+function saveCart(){localStorage.setItem("mmb_cart",JSON.stringify(cart));cartCount()}
+function prod(id){return DB.products.find(p=>p.code===id||String(p.id)===String(id))}
+function disc(p){return p.reg>p.price?Math.round((1-p.price/p.reg)*100):0}
+async function load(){
+  try{const r=await fetch("products.json?t="+Date.now());DB=await r.json()}catch(e){}
+  cartCount();route();
+}
+function card(p){
+  const c=p.colors[0]||{img:"images/logo.jpg"};
+  return `<div class="card"><a href="#/product/${p.code}"><div class="ph"><img loading="lazy" src="${esc(c.img)}" alt="${esc(p.name)}">
+  ${p.badge?`<span class="badge">${esc(p.badge)}</span>`:""}${disc(p)?`<span class="save">Save ${disc(p)}%</span>`:""}</div></a>
+  <div class="bd"><div class="nm">${esc(p.name)}</div>
+  <div class="pricerow"><span class="price">${fmt(p.price)}</span>${p.reg>p.price?`<span class="reg">${fmt(p.reg)}</span>`:""}</div>
+  <button class="addpill" onclick="quickAdd('${p.code}')">Add to Cart</button></div></div>`;
+}
+function quickAdd(code){const p=prod(code);addToCart(p,p.colors[0].name,p.sizes[1]?.size||p.sizes[0].size,1)}
+function addToCart(p,color,size,qty){
+  const img=(p.colors.find(c=>c.name===color)||p.colors[0]).img;
+  const ex=cart.find(i=>i.code===p.code&&i.color===color&&i.size===size);
+  if(ex)ex.qty+=qty;else cart.push({code:p.code,name:p.name,color,size,qty,price:p.price,img});
+  saveCart();toast("Added to cart ✓");
+}
+function home(){
+  const ps=DB.products.filter(p=>p.active!==false);
+  app.innerHTML=`<section class="hero"><img src="images/logo.jpg" alt="MM Brothers">
+  <div><h1>Premium Islamic Caps,<br>made to wear with pride.</h1>
+  <p>MM Brothers Islamic Caps, Mardan — ${ps.length} designs, ${ps.reduce((a,p)=>a+p.colors.length,0)} colours. Pick your design, colour and size. Cash on delivery, all over Pakistan.</p>
+  <button class="cta" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Shop Caps</button></div></section>
+  <h2 class="sec" id="shop">All Caps</h2><div class="grid">${ps.map(card).join("")}</div>`;
+  $("#stickybar").classList.remove("show");
+}
+let cur=null;
+function productPage(code){
+  const p=prod(code); if(!p){app.innerHTML="<p style='padding:40px 0'>Product not found.</p>";return}
+  cur={p,color:p.colors[0].name,size:(p.sizes[1]||p.sizes[0]).size,qty:1};
+  renderProduct();
+}
+function renderProduct(){
+  const p=cur.p, col=p.colors.find(c=>c.name===cur.color)||p.colors[0];
+  const rel=DB.products.filter(x=>x.code!==p.code&&x.active!==false).slice(0,4);
+  app.innerHTML=`<div class="pwrap"><div>
+    <div class="pimg"><img src="${esc(col.img)}" alt="${esc(p.name)} ${esc(col.name)}">
+    ${disc(p)?`<span class="save">Save ${disc(p)}%</span>`:""}${p.badge?`<span class="badge">${esc(p.badge)}</span>`:""}</div>
+    <div class="thumbs">${p.colors.map(c=>`<img src="${esc(c.img)}" title="${esc(c.name)}" class="${c.name===cur.color?"on":""}" onclick="setColor('${esc(c.name)}')">`).join("")}
+    ${(p.gallery||[]).map(g=>`<img src="${esc(g)}" title="All colours">`).join("")}</div></div>
+  <div><div class="ptitle">${esc(p.name)}</div>
+    <div class="pprice">${fmt(p.price)} ${p.reg>p.price?`<span class="reg" style="font-size:17px">${fmt(p.reg)}</span>`:""}</div>
+    ${disc(p)?`<div class="saving">You save ${fmt(p.reg-p.price)} (${disc(p)}% off)</div>`:""}
+    <div class="lbl">Colour: ${esc(cur.color)}</div>
+    <div class="chips">${p.colors.map(c=>`<button class="chip ${c.name===cur.color?"on":""}" onclick="setColor('${esc(c.name)}')">${esc(c.name)}</button>`).join("")}</div>
+    <div class="lbl">Size</div>
+    <div class="chips">${p.sizes.map(s=>`<button class="chip ${s.size===cur.size?"on":""}" ${s.stock<=0?"disabled":""} onclick="setSize('${esc(s.size)}')">${esc(s.size)}${s.stock<=0?" · Out":""}</button>`).join("")}</div>
+    <div class="lbl">Quantity</div>
+    <span class="qty"><button onclick="setQty(-1)">−</button>${cur.qty}<button onclick="setQty(1)">+</button></span>
+    <div class="btnrow" id="mainbtns">
+      <button class="btn dark" onclick="addToCart(cur.p,cur.color,cur.size,cur.qty)">Add to Cart</button>
+      <button class="btn red" onclick="addToCart(cur.p,cur.color,cur.size,cur.qty);location.hash='#/checkout'">Buy It Now</button></div>
+    <div class="rows">
+      <div class="row"><b>Delivery</b><span>All over Pakistan</span></div>
+      <div class="row"><b>Payment</b><span>Cash on Delivery</span></div>
+      <div class="row"><b>Colours</b><span>${p.colors.length} colours available</span></div>
+    </div>
+    <details open><summary>At a Glance</summary><p>${esc(p.name)} by MM Brothers Islamic Caps, Mardan. ${p.colors.length} colour${p.colors.length>1?"s":""}: ${p.colors.map(c=>esc(c.name)).join(", ")}. Sizes ${p.sizes.map(s=>esc(s.size)).join(", ")}.</p></details>
+    <details><summary>Inside the Design</summary><p>${esc(p.desc)}</p></details>
+    <details><summary>Description</summary><p>${esc(p.desc)}</p></details>
+    <details><summary>Shipping &amp; Returns</summary><p>Cash on delivery across Pakistan. Please check your size before ordering; for any issue with your order, contact the shop with your order number.</p></details>
+    <details><summary>Reviews</summary><p>No reviews yet. Reviews from verified buyers will appear here.</p></details>
+  </div></div>
+  <h2 class="sec">You May Also Like</h2><div class="grid">${rel.map(card).join("")}</div>`;
+  const sb=$("#stickybar");
+  sb.innerHTML=`<div class="sb-in"><img src="${esc(col.img)}"><div><div class="nm">${esc(p.name)} · ${esc(cur.color)}</div><div class="pr">${fmt(p.price)}</div></div><div class="sp"></div>
+  <button class="btn dark" onclick="addToCart(cur.p,cur.color,cur.size,cur.qty)">Add to Cart</button>
+  <button class="btn red" onclick="addToCart(cur.p,cur.color,cur.size,cur.qty);location.hash='#/checkout'">Buy It Now</button></div>`;
+  const mb=$("#mainbtns");
+  const io=new IntersectionObserver(e=>{sb.classList.toggle("show",!e[0].isIntersecting)},{threshold:0});
+  if(mb)io.observe(mb);
+  window.scrollTo(0,0);
+}
+function setColor(n){cur.color=n;renderProduct()}
+function setSize(s){cur.size=s;renderProduct()}
+function setQty(d){cur.qty=Math.max(1,cur.qty+d);renderProduct()}
+function cartPage(){
+  $("#stickybar").classList.remove("show");
+  if(!cart.length){app.innerHTML=`<div class="panel"><h2 class="sec">Your Cart</h2><p class="mut">Your cart is empty.</p><br><a href="#/"><button class="btn red">Shop Caps</button></a></div>`;return}
+  const total=cart.reduce((a,i)=>a+i.price*i.qty,0);
+  app.innerHTML=`<div class="panel"><h2 class="sec">Your Cart</h2>
+  ${cart.map((i,x)=>`<div class="lineitem"><img src="${esc(i.img)}"><div style="flex:1"><b>${esc(i.name)}</b>
+    <div class="mut">${esc(i.color)} · Size ${esc(i.size)} · Qty ${i.qty}</div></div>
+    <b>${fmt(i.price*i.qty)}</b><button class="chip" onclick="rmItem(${x})">Remove</button></div>`).join("")}
+  <div class="row"><b>Total (Cash on Delivery)</b><b>${fmt(total)}</b></div>
+  <div class="btnrow"><button class="btn red" onclick="location.hash='#/checkout'">Checkout — Cash on Delivery</button>
+  <a href="#/"><button class="btn dark">Continue Shopping</button></a></div></div>`;
+}
+function rmItem(x){cart.splice(x,1);saveCart();cartPage()}
+function checkoutPage(){
+  $("#stickybar").classList.remove("show");
+  if(!cart.length){location.hash="#/cart";return}
+  const total=cart.reduce((a,i)=>a+i.price*i.qty,0);
+  app.innerHTML=`<div class="panel"><h2 class="sec">Checkout — Cash on Delivery</h2>
+  <p class="mut" style="margin-bottom:16px">${cart.map(i=>`${esc(i.name)} (${esc(i.color)}, ${esc(i.size)}) × ${i.qty}`).join(" · ")}<br><b>Total: ${fmt(total)}</b> — pay cash when your parcel arrives.</p>
+  <form id="co">
+   <div class="f"><label>Full name</label><input required id="co_name" autocomplete="name"></div>
+   <div class="f"><label>Mobile number</label><input required id="co_phone" inputmode="tel" placeholder="03xx-xxxxxxx"></div>
+   <div class="f"><label>City</label><input required id="co_city"></div>
+   <div class="f"><label>Complete address</label><textarea required id="co_addr" rows="3"></textarea></div>
+   <button class="btn red" type="submit">Place Order — ${fmt(total)} COD</button>
+  </form></div>`;
+  $("#co").onsubmit=e=>{e.preventDefault();placeOrder(total)};
+}
+function placeOrder(total){
+  const orders=JSON.parse(localStorage.getItem("mmb_orders")||"[]");
+  const seq=1001+orders.length;
+  const o={number:"MM-"+seq,at:new Date().toISOString(),name:$("#co_name").value.trim(),
+    phone:$("#co_phone").value.trim(),city:$("#co_city").value.trim(),address:$("#co_addr").value.trim(),
+    items:cart,total,status:"Pending"};
+  orders.push(o);localStorage.setItem("mmb_orders",JSON.stringify(orders));
+  cart=[];saveCart();
+  app.innerHTML=`<div class="panel" style="text-align:center"><h2 class="sec">Order Placed ✓</h2>
+  <p>Your order number is <b style="font-size:22px;color:var(--red)">${o.number}</b></p>
+  <p class="mut" style="margin:12px 0">Total ${fmt(total)} — cash on delivery. Keep your order number safe; you can track your order with it and your mobile number.</p>
+  <a href="#/track"><button class="btn dark">Track Order</button></a> <a href="#/"><button class="btn red">Shop More</button></a></div>`;
+}
+function trackPage(){
+  $("#stickybar").classList.remove("show");
+  app.innerHTML=`<div class="panel"><h2 class="sec">Track Your Order</h2>
+  <form id="tr"><div class="f"><label>Order number</label><input required id="tr_no" placeholder="MM-1001"></div>
+  <div class="f"><label>Mobile number</label><input required id="tr_ph" inputmode="tel"></div>
+  <button class="btn red">Track</button></form><div id="tr_out" style="margin-top:18px"></div></div>`;
+  $("#tr").onsubmit=e=>{e.preventDefault();
+    const no=$("#tr_no").value.trim().toUpperCase(),ph=$("#tr_ph").value.replace(/\D/g,"");
+    const o=JSON.parse(localStorage.getItem("mmb_orders")||"[]").find(x=>x.number===no&&x.phone.replace(/\D/g,"").endsWith(ph.slice(-10)));
+    $("#tr_out").innerHTML=o?`<div class="row"><b>Status</b><span>${esc(o.status)}</span></div>
+      <div class="row"><b>Items</b><span>${o.items.map(i=>esc(i.name)+" ("+esc(i.color)+", "+esc(i.size)+") × "+i.qty).join(", ")}</span></div>
+      <div class="row"><b>Total</b><span>${fmt(o.total)} COD</span></div>
+      <div class="row"><b>City</b><span>${esc(o.city)}</span></div>`
+      :`<p class="err">No order found with that number and mobile. Please check and try again.</p>`;};
+}
+function route(){
+  const h=location.hash||"#/";
+  if(h.startsWith("#/product/"))productPage(decodeURIComponent(h.slice(10)));
+  else if(h==="#/cart")cartPage();
+  else if(h==="#/checkout")checkoutPage();
+  else if(h==="#/track")trackPage();
+  else if(h==="#/admin")location.href="admin/";
+  else home();
+}
+addEventListener("hashchange",route);
+load();
+</script>
+</body></html>
