@@ -127,33 +127,6 @@
      "stock": 50
     }
    ]
-  },
-  {
-   "id": 999,
-   "code": "TEST",
-   "name": "Admin Test Cap",
-   "category": "Pleated",
-   "badge": "Test",
-   "price": 123,
-   "reg": 200,
-   "placeholderPrice": true,
-   "desc": "Temporary admin verification product.",
-   "active": true,
-   "inStock": false,
-   "colors": [
-    {
-     "name": "White",
-     "img": "images/admin-test-cap.jpg",
-     "stock": null
-    }
-   ],
-   "gallery": [],
-   "sizes": [
-    {
-     "size": "22",
-     "stock": 0
-    }
-   ]
   }
  ],
  "store": "MM Brothers Islamic Caps"
