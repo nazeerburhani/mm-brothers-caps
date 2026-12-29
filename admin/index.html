@@ -1,278 +1,216 @@
 <!doctype html>
-<html lang="ur" dir="rtl"><head>
+<html lang="en">
+<head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ایڈمن — MM Brothers Islamic Caps</title>
-<link rel="icon" href="../images/logo.jpg">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Archivo:wght@500;600;700;800&display=swap" rel="stylesheet">
+<title>MM Brothers Caps — Admin</title>
 <style>
-:root{--red:#8f1010;--red2:#6d0b0b;--gold:#b8913a;--cream:#faf5ea;--ink:#241a10;--ink2:#6b5d49;--line:#e7dbc0;--green:#1c6b34}
-*{box-sizing:border-box;margin:0}body{font-family:"Noto Nastaliq Urdu",serif;background:var(--cream);color:var(--ink);padding:18px;line-height:2}
-.latin{font-family:Archivo,system-ui,sans-serif;direction:ltr;unicode-bidi:embed}
-.wrap{max-width:1020px;margin:auto}h1{font-size:26px}h2{font-size:20px;margin:18px 0 8px}
-.panel{background:#fffdf8;border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;box-shadow:0 10px 28px rgba(60,40,10,.07)}
-label{display:block;font-weight:700;font-size:14.5px;margin:12px 0 4px}
-input,select,textarea{width:100%;padding:9px 13px;border:1.5px solid var(--line);border-radius:12px;font-size:15px;background:#fff;font-family:inherit;line-height:1.9}
-.btn{border:0;border-radius:999px;padding:7px 20px;font-weight:700;cursor:pointer;font-size:15px;line-height:1.9}
-.btn:disabled{opacity:.55;cursor:wait}
-.red{background:linear-gradient(135deg,var(--red),var(--red2));color:#fff}.dark{background:var(--ink);color:#fff}
-.gold{background:linear-gradient(135deg,var(--gold),#96742a);color:#fff}.ghost{background:#fff;border:1.5px solid var(--line)}
-table{width:100%;border-collapse:collapse;font-size:14.5px}td,th{padding:9px 8px;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle}
-td img{width:52px;height:60px;object-fit:cover;border-radius:10px}
-.mut{color:var(--ink2);font-size:13.5px;line-height:2}.err{color:var(--red);font-weight:700}.ok{color:var(--green);font-weight:700}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:640px){.grid2{grid-template-columns:1fr}}
-.colorrow{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
-.colorrow img{width:58px;height:66px;object-fit:cover;border-radius:11px}
-.colorrow input[type=text]{flex:1;min-width:130px}
-.tabs{display:flex;gap:9px;margin-top:16px;flex-wrap:wrap;align-items:center}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:13px;margin-top:16px}
-.stat{background:#fffdf8;border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center}
-.stat b{font-family:Archivo;font-size:27px;display:block;line-height:1.3;color:var(--red)}
-.stat span{font-size:14px;color:var(--ink2)}
-.switch{position:relative;display:inline-block;width:56px;height:30px;vertical-align:middle}
-.switch input{opacity:0;width:0;height:0}
-.slider{position:absolute;inset:0;background:#c9b995;border-radius:999px;transition:.25s;cursor:pointer}
-.slider::before{content:"";position:absolute;width:24px;height:24px;border-radius:50%;background:#fff;top:3px;inset-inline-start:3px;transition:.25s;box-shadow:0 2px 6px rgba(0,0,0,.25)}
-.switch input:checked+.slider{background:var(--green)}
-.switch input:checked+.slider::before{transform:translateX(-26px)}
-.qtybox{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:2px 9px;margin:2px}
-.qtybox button{border:0;background:none;font-size:17px;font-weight:800;cursor:pointer;font-family:Archivo;padding:0 3px}
-.qtybox input{width:52px;border:0;text-align:center;padding:2px;font-family:Archivo;font-weight:700}
-.qtybox .sz{font-family:Archivo;font-weight:800;font-size:13px;color:var(--ink2)}
-.low{color:var(--red);font-weight:700}.pill{display:inline-block;border-radius:999px;padding:1px 12px;font-size:13px;font-weight:700;line-height:1.9}
-.pill.in{background:#e2f2e5;color:var(--green)}.pill.out{background:#fbe3e3;color:var(--red)}.pill.lowp{background:#fdf0d3;color:#8a6414}
-.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}
-.toolbar input{flex:1;min-width:180px}.toolbar select{width:auto}
-#savestate{font-weight:700}
-</style></head><body><div class="wrap">
-<h1>ایڈمن پینل — <span class="latin">MM Brothers Islamic Caps</span></h1>
-<p class="mut">یہاں سے نئی ٹوپی شامل کریں، سائز اور مقدار (اسٹاک) بدلیں، تصویر اپ لوڈ کریں — تبدیلی ویب سائٹ پر لائیو ہو جائے گی (ایک دو منٹ میں)۔ مقدار صفر ہو جائے تو ٹوپی ویب سائٹ پر ”ختم ہو گیا“ دکھے گی۔</p>
-<div id="login" class="panel">
- <label>ایڈمن پاس ورڈ</label><input type="password" id="pw" autocomplete="current-password">
- <label>GitHub ٹوکن (صرف پہلی دفعہ — اسی براؤزر میں محفوظ ہو جاتا ہے)</label>
- <input type="password" id="tok" placeholder="github_pat_..." dir="ltr" style="text-align:left">
- <p class="mut" style="margin-top:10px">ٹوکن بنانے کا طریقہ: <span class="latin">github.com → Settings → Developer settings → Fine-grained tokens → Generate new token</span> → <span class="latin">Repository access: Only select repositories → mm-brothers-caps</span> → <span class="latin">Permissions: Contents: Read and write</span> → <span class="latin">Generate</span>۔ ٹوکن یہاں لگا دیں۔</p>
- <br><button class="btn red" onclick="doLogin()">لاگ اِن کریں</button> <span id="loginmsg"></span>
+:root{--red:#8f1010;--gold:#b8913a;--cream:#faf5ea;--ink:#241d16;--muted:#756a5d;--line:#e7dcc8}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--cream);color:var(--ink)}
+.wrap{max-width:1120px;margin:auto;padding:24px 18px 60px}.card{background:#fffdf8;border:1px solid var(--line);border-radius:22px;padding:22px;margin-bottom:18px;box-shadow:0 12px 32px rgba(80,45,10,.07)}
+h1{font-family:Georgia,serif;margin:0 0 6px}h2{margin:0 0 14px}h3{margin:20px 0 10px}.muted{color:var(--muted);line-height:1.6}
+label{display:block;font-weight:750;margin:12px 0 6px}input,select,textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px;background:#fff;font:inherit}
+button{font:inherit;cursor:pointer}.btn{border:0;border-radius:999px;padding:11px 18px;background:var(--red);color:#fff;font-weight:850}.btn.alt{background:#fff;color:var(--red);border:1px solid var(--gold)}.btn.danger{background:#fff;color:#b00020;border:1px solid #e3a7ad}.btn:disabled{opacity:.55;cursor:wait}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.product{display:grid;grid-template-columns:92px 1fr auto;gap:16px;align-items:start;border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:12px;background:#fff}
+.product img{width:92px;height:92px;object-fit:cover;border-radius:14px}.badge{display:inline-block;background:#f3e5c3;color:#7a5a12;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:800}.badge.out{background:#f6d7d7;color:#8f1010}.badge.warn{background:#fff0c2;color:#7a5a12}
+.stockRows{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.stockBox{border:1px solid var(--line);border-radius:14px;padding:8px;background:var(--cream);display:flex;align-items:center;gap:6px}.stockBox input{width:64px;padding:7px}.stockBox button{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:#fff;font-weight:900}
+.switch{display:flex;align-items:center;gap:8px;font-weight:800}.switch input{width:auto;transform:scale(1.25)}
+.colorRow,.sizeRow{display:grid;grid-template-columns:1fr 1fr 130px auto;gap:10px;align-items:end;border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:10px;background:#fff}
+.sizeRow{grid-template-columns:1fr 1fr auto}.thumb{width:74px;height:74px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.status{padding:13px 15px;border-radius:14px;background:#eef7ee;border:1px solid #bcd8bc;margin-bottom:16px;display:none}.status.err{background:#fdecec;border-color:#efb3b3}
+.hidden{display:none!important}.order{border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px;background:#fff}
+@media(max-width:760px){.grid,.grid3{grid-template-columns:1fr}.product{grid-template-columns:74px 1fr}.product .actions{grid-column:1/-1}.colorRow{grid-template-columns:1fr}}
+</style>
+</head>
+<body><div class="wrap">
+<div class="card" id="loginCard">
+<h1>MM Brothers Caps Admin</h1>
+<p class="muted">Enter the admin password to manage products, photos, sizes, stock and orders.</p>
+<label>Admin password</label><input type="password" id="password" autocomplete="current-password">
+<div class="row" style="margin-top:16px"><button class="btn" id="loginBtn">Sign In</button><a href="../">View Website</a></div>
+<p class="muted" id="loginError"></p>
 </div>
-<div id="panel" style="display:none">
- <div class="tabs">
-  <button class="btn dark" onclick="showTab('products')">ٹوپیاں و اسٹاک</button>
-  <button class="btn ghost" onclick="showTab('orders')">آرڈرز</button>
-  <button class="btn ghost" onclick="logout()">لاگ آؤٹ</button>
-  <span id="savestate"></span>
-  <a href="../" style="margin-inline-start:auto"><button class="btn gold">ویب سائٹ دیکھیں</button></a>
- </div>
- <div class="stats" id="stats"></div>
- <div id="tab-products">
-  <div class="panel"><h2 style="margin-top:0">اسٹاک مینیجر (<span class="latin" id="pcount"></span> ٹوپیاں)</h2>
-  <div class="toolbar">
-    <input id="q" placeholder="ٹوپی تلاش کریں…" oninput="renderList()">
-    <select id="fstock" onchange="renderList()">
-      <option value="all">سب</option><option value="in">دستیاب</option>
-      <option value="out">ختم شدہ</option><option value="low">کم اسٹاک (5 یا کم)</option></select>
-  </div>
-  <div id="plist">لوڈ ہو رہا ہے…</div>
-  <br><button class="btn red" onclick="editProduct(null)">+ نئی ٹوپی شامل کریں</button></div>
-  <div class="panel" id="editor" style="display:none"></div>
- </div>
- <div id="tab-orders" style="display:none">
-  <div class="panel"><h2 style="margin-top:0">آرڈرز (اس ڈیوائس پر)</h2><div id="olist"></div>
-  <p class="mut">نوٹ: ابھی آرڈر گاہک کی اپنی ڈیوائس پر محفوظ ہوتے ہیں، اس لیے آرڈر پر اسٹاک خودکار کم نہیں ہوتا — مقدار یہاں سے خود کم کر دیں۔ تمام آرڈرز ایک جگہ لانے کے لیے بیک اینڈ چاہیے (Vercel/Cloudflare)۔</p></div>
- </div>
-</div></div>
+
+<div id="app" class="hidden">
+<div class="card"><div class="row" style="justify-content:space-between"><div><h1>Stock Manager</h1><p class="muted" style="margin:0">Add or edit caps, upload photos, set sizes and quantities, and mark items out of stock.</p></div><a href="../">View Website</a></div></div>
+<div class="status" id="status"></div>
+
+<div class="card" id="tokenCard">
+<h2>Publishing Setup</h2>
+<p class="muted">Publishing uses GitHub. Paste the publishing key once on this device; after that, Add, Edit, Delete, photo uploads and stock changes publish from this panel. <span lang="ur" dir="rtl">یہ صرف ایک بار لگانا ہے، پھر ایڈمن سے سب تبدیلیاں live ہو جائیں گی۔</span></p>
+<label>GitHub publishing key</label><input type="password" id="token" placeholder="Paste key once">
+<div class="row" style="margin-top:12px"><button class="btn alt" id="saveToken">Save Key on This Device</button><button class="btn alt" id="clearToken">Remove Key</button><span class="muted" id="tokenState"></span></div>
+</div>
+
+<div class="card">
+<div class="row" style="justify-content:space-between"><h2>Products</h2><button class="btn" id="newProduct">+ Add New Cap</button></div>
+<div id="productList">Loading…</div>
+</div>
+
+<div class="card hidden" id="editorCard">
+<h2 id="editorTitle">Add Cap</h2>
+<input type="hidden" id="fId">
+<div class="grid">
+<div><label>Product name</label><input id="fName" placeholder="e.g. Buraq Cap"></div>
+<div><label>Product code</label><input id="fCode" placeholder="e.g. MM-03"></div>
+<div><label>Category</label><input id="fCategory" placeholder="e.g. Pleated"></div>
+<div><label>Badge</label><input id="fBadge" placeholder="New / Best Seller"></div>
+<div><label>Sale price (Rs)</label><input id="fPrice" type="number" min="0"></div>
+<div><label>Regular price (Rs)</label><input id="fReg" type="number" min="0"></div>
+</div>
+<label>Description</label><textarea id="fDesc" rows="3"></textarea>
+<div class="row" style="margin-top:14px">
+<label class="switch"><input type="checkbox" id="fActive" checked> Active on website</label>
+<label class="switch"><input type="checkbox" id="fInStock" checked> In stock</label>
+<label class="switch"><input type="checkbox" id="fPlaceholder"> Placeholder price</label>
+</div>
+
+<h3>Colours &amp; Photos</h3>
+<div id="colorRows"></div>
+<button class="btn alt" id="addColor">+ Add Colour</button>
+
+<h3>Extra Gallery Photos</h3>
+<div class="row" id="galleryThumbs"></div>
+<label>Upload gallery photos</label><input type="file" id="galleryFiles" accept="image/*" multiple>
+
+<h3>Sizes &amp; Quantity</h3>
+<div id="sizeRows"></div>
+<button class="btn alt" id="addSize">+ Add Size</button>
+
+<div class="row" style="margin-top:22px"><button class="btn" id="saveProduct">Save &amp; Publish</button><button class="btn alt" id="cancelEdit">Cancel</button><button class="btn danger hidden" id="deleteProduct">Delete Cap</button></div>
+</div>
+
+<div class="card"><h2>Orders on This Device</h2><div id="orders"></div></div>
+</div>
+</div>
+
 <script>
-const REPO="nazeerburhani/mm-brothers-caps";
-const ADMIN_HASH="b7539f15d5ac769f97b65d3307b41960825dc761ee7336ccd12bae2e583195e7";
-const CATS={band:"بینڈ اور پٹی",classic:"کلاسک",patterned:"نقش دار بنائی",royal:"شاہی و پلیٹڈ",quilted:"کوئلٹڈ",embroidered:"کڑھائی دار"};
-const STATUS_UR={Pending:"زیرِ التوا",Confirmed:"تصدیق ہو گیا",Dispatched:"بھیج دیا گیا",Delivered:"مل گیا",Cancelled:"منسوخ"};
-let DB=null, sha=null, editing=null, saving=false;
-const $=s=>document.querySelector(s);
-const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-async function sha256(t){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));
- return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
-function token(){return localStorage.getItem("mmb_gh_token")||""}
-async function gh(method,path,body){
- const r=await fetch("https://api.github.com/repos/"+REPO+path,{method,
-  headers:{Authorization:"Bearer "+token(),Accept:"application/vnd.github+json","Content-Type":"application/json"},
-  body:body?JSON.stringify(body):undefined});
- if(!r.ok)throw new Error("GitHub "+r.status+": "+(await r.text()).slice(0,200));
- return r.status===204?{}:r.json();
+const OWNER='nazeerburhani',REPO='mm-brothers-caps',BRANCH='main',PASS_HASH='b7539f15d5ac769f97b65d3307b41960825dc761ee7336ccd12bae2e583195e7';
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let catalogue={store:'MM Brothers Islamic Caps',currency:'PKR',products:[]},catalogueSha=null,editingGallery=[];
+function status(msg,err=false){const el=$('#status');el.textContent=msg;el.className='status'+(err?' err':'');el.style.display='block';window.scrollTo({top:0,behavior:'smooth'})}
+async function sha256(text){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+$('#loginBtn').onclick=async()=>{if(await sha256($('#password').value)===PASS_HASH){sessionStorage.setItem('mmCapsAdmin','1');showApp()}else $('#loginError').textContent='Wrong password.'};
+$('#password').addEventListener('keydown',e=>{if(e.key==='Enter')$('#loginBtn').click()});
+function token(){return localStorage.getItem('mmCapsGithubToken')||''}
+function tokenState(){$('#tokenState').textContent=token()?'Key saved on this device. Publishing is ready.':'No key saved yet.'}
+$('#saveToken').onclick=()=>{const v=$('#token').value.trim();if(!v)return status('Paste the publishing key first.',true);localStorage.setItem('mmCapsGithubToken',v);$('#token').value='';tokenState();status('Publishing key saved on this device.')};
+$('#clearToken').onclick=()=>{localStorage.removeItem('mmCapsGithubToken');tokenState();status('Publishing key removed from this device.')};
+async function gh(path,options={}){
+ if(!token())throw new Error('Publishing key is not saved on this device yet. Add it in Publishing Setup above.');
+ const r=await fetch('https://api.github.com/repos/'+OWNER+'/'+REPO+path,{...options,headers:{'Accept':'application/vnd.github+json','Authorization':'Bearer '+token(),'X-GitHub-Api-Version':'2022-11-28','Content-Type':'application/json',...(options.headers||{})}});
+ const data=await r.json().catch(()=>({}));
+ if(!r.ok)throw new Error(data.message||('GitHub error '+r.status));
+ return data;
 }
-async function doLogin(){
- const pw=$("#pw").value, tk=$("#tok").value.trim();
- if(await sha256(pw)!==ADMIN_HASH){$("#loginmsg").innerHTML='<span class="err">غلط پاس ورڈ۔</span>';return}
- if(tk)localStorage.setItem("mmb_gh_token",tk);
- if(!token()){$("#loginmsg").innerHTML='<span class="err">GitHub ٹوکن بھی چاہیے (تبدیلی لائیو کرنے کے لیے)۔</span>';return}
- sessionStorage.setItem("mmb_admin","1");showPanel();
-}
-function logout(){sessionStorage.removeItem("mmb_admin");location.reload()}
-function showTab(t){$("#tab-products").style.display=t==="products"?"":"none";$("#tab-orders").style.display=t==="orders"?"":"none";if(t==="orders")renderOrders()}
-async function showPanel(){
- $("#login").style.display="none";$("#panel").style.display="";
- try{const f=await gh("GET","/contents/products.json");sha=f.sha;
-  DB=JSON.parse(decodeURIComponent(escape(atob(f.content.replace(/\n/g,"")))));renderList();}
- catch(e){$("#plist").innerHTML='<span class="err">'+esc(e.message)+'</span><p class="mut">ٹوکن جانچیں — <span class="latin">Contents: Read and write</span> اجازت ہونی چاہیے۔</p>'}
-}
-function totalQty(p){return (p.sizes||[]).reduce((a,s)=>a+Math.max(0,+s.stock||0),0)}
-function isOut(p){return p.inStock===false||totalQty(p)<=0}
-function isLow(p){return !isOut(p)&&(p.sizes||[]).some(s=>+s.stock<=5)}
-async function publish(msg){
- if(saving)return false; saving=true;
- const st=$("#savestate");st.textContent="محفوظ ہو رہا ہے…";st.className="mut";
+function b64ToText(b64){const bin=atob(b64.replace(/\n/g,''));const bytes=Uint8Array.from(bin,c=>c.charCodeAt(0));return new TextDecoder().decode(bytes)}
+function textToB64(text){const bytes=new TextEncoder().encode(text);let bin='';bytes.forEach(b=>bin+=String.fromCharCode(b));return btoa(bin)}
+async function loadCatalogue(){
  try{
-  const content=btoa(unescape(encodeURIComponent(JSON.stringify(DB,null,1))));
-  const r=await gh("PUT","/contents/products.json",{message:msg,content,sha});
-  sha=r.content.sha;st.textContent="محفوظ ہو گیا ✓ ویب سائٹ پر ایک دو منٹ میں لائیو";st.className="ok";
-  return true;
- }catch(e){st.textContent="خرابی: "+e.message;st.className="err";return false}
- finally{saving=false}
+  if(token()){const f=await gh('/contents/products.json?ref='+BRANCH);catalogueSha=f.sha;catalogue=JSON.parse(b64ToText(f.content))}
+  else{const r=await fetch('../products.json?v='+Date.now());catalogue=await r.json();catalogueSha=null}
+ }catch(e){const r=await fetch('../products.json?v='+Date.now());catalogue=await r.json();catalogueSha=null;status('Loaded website catalogue. Publishing check: '+e.message,true)}
+ renderProducts();renderOrders();
 }
-function renderStats(){
- const ps=DB.products, orders=JSON.parse(localStorage.getItem("mmb_orders")||"[]");
- $("#stats").innerHTML=`
-  <div class="stat"><b>${ps.length}</b><span>کل ٹوپیاں</span></div>
-  <div class="stat"><b>${ps.reduce((a,p)=>a+p.colors.length,0)}</b><span>کل رنگ</span></div>
-  <div class="stat"><b>${ps.filter(isOut).length}</b><span>ختم شدہ</span></div>
-  <div class="stat"><b>${ps.filter(isLow).length}</b><span>کم اسٹاک</span></div>
-  <div class="stat"><b>${orders.length}</b><span>آرڈرز (اس ڈیوائس)</span></div>`;
+async function publishCatalogue(message){
+ if(!catalogueSha){const f=await gh('/contents/products.json?ref='+BRANCH);catalogueSha=f.sha}
+ const body={message,content:textToB64(JSON.stringify(catalogue,null,1)+'\n'),sha:catalogueSha,branch:BRANCH};
+ const res=await gh('/contents/products.json',{method:'PUT',body:JSON.stringify(body)});
+ catalogueSha=res.content.sha;return res;
 }
-function renderList(){
- renderStats();
- $("#pcount").textContent=DB.products.length;
- const q=($("#q").value||"").toLowerCase(), f=$("#fstock").value;
- const rows=DB.products.map((p,i)=>({p,i})).filter(({p})=>
-   (!q||p.name.toLowerCase().includes(q)) &&
-   (f==="all"||(f==="in"&&!isOut(p))||(f==="out"&&isOut(p))||(f==="low"&&isLow(p))));
- $("#plist").innerHTML=rows.length?"<table><tr><th></th><th>ٹوپی</th><th>قیمت</th><th>سائز و مقدار</th><th>دستیابی</th><th></th></tr>"+
- rows.map(({p,i})=>`<tr><td><img src="../${esc((p.colors[0]||{}).img||"images/logo.jpg")}"></td>
- <td><b class="latin">${esc(p.name)}</b><br><span class="mut">${esc(CATS[p.category]||"")} · ${p.colors.length} رنگ · <span class="latin">${esc(p.code)}</span>${p.placeholderPrice?' · <b style="color:#8f1010">عارضی قیمت</b>':""}</span></td>
- <td class="latin">Rs ${Number(p.price).toLocaleString()}<br><span class="mut"><s>${Number(p.reg).toLocaleString()}</s></span></td>
- <td>${p.sizes.map((s,x)=>`<span class="qtybox"><span class="sz">${esc(s.size)}</span>
-   <button onclick="adjQty(${i},${x},-1)">−</button>
-   <input type="number" min="0" value="${s.stock}" class="${+s.stock<=5?"low":""}" onchange="setQty(${i},${x},this.value)">
-   <button onclick="adjQty(${i},${x},1)">+</button></span>`).join("")}
-   <div class="mut">کل مقدار: <b class="latin">${totalQty(p)}</b></div></td>
- <td><label class="switch"><input type="checkbox" ${p.inStock!==false?"checked":""} onchange="toggleStock(${i},this.checked)"><span class="slider"></span></label>
-   <div>${isOut(p)?'<span class="pill out">ختم ہو گیا</span>':isLow(p)?'<span class="pill lowp">کم اسٹاک</span>':'<span class="pill in">دستیاب ہے</span>'}</div></td>
- <td><button class="btn ghost" onclick="editProduct(${i})">تبدیل کریں</button>
- <button class="btn ghost" onclick="delProduct(${i})">حذف کریں</button></td></tr>`).join("")+"</table>"
- :'<p class="mut">کوئی ٹوپی نہیں ملی۔</p>';
-}
-async function adjQty(i,x,d){const s=DB.products[i].sizes[x];s.stock=Math.max(0,(+s.stock||0)+d);renderList();
- await publish("Admin: quantity "+DB.products[i].name+" size "+s.size+" = "+s.stock);renderList()}
-async function setQty(i,x,v){const s=DB.products[i].sizes[x];s.stock=Math.max(0,+v||0);renderList();
- await publish("Admin: quantity "+DB.products[i].name+" size "+s.size+" = "+s.stock);renderList()}
-async function toggleStock(i,on){DB.products[i].inStock=on;renderList();
- await publish("Admin: "+DB.products[i].name+" "+(on?"in stock":"out of stock"));renderList()}
-function editProduct(i){
- editing=i===null?{id:Math.max(0,...DB.products.map(p=>p.id))+1,
-  code:"MM-"+String(Math.max(0,...DB.products.map(p=>p.id))+1).padStart(2,"0"),
-  name:"",price:890,reg:1190,category:"classic",badge:"",desc:"",
-  colors:[{name:"",img:"",extra:[],stock:null}],gallery:[],
-  sizes:["21","22","22.5","23"].map(s=>({size:s,stock:50})),active:true,inStock:true}
- :JSON.parse(JSON.stringify(DB.products[i]));
- editing._idx=i;editing._files={};renderEditor();
-}
-function offText(){const p=+($("#e_price")||{}).value||0,r=+($("#e_reg")||{}).value||0;
- const el=$("#offmsg");if(el)el.textContent=r>p?("رعایت: "+Math.round((1-p/r)*100)+"٪ · بچت Rs "+(r-p).toLocaleString()):""}
-function renderEditor(){
- const p=editing,ed=$("#editor");ed.style.display="";
- ed.innerHTML=`<h2 style="margin-top:0">${p._idx===null?"نئی ٹوپی شامل کریں":"تبدیل کریں — "+esc(p.name)}</h2>
- <div class="grid2"><div><label>ٹوپی کا نام</label><input id="e_name" value="${esc(p.name)}"></div>
- <div><label>کیٹیگری</label><select id="e_cat">${Object.keys(CATS).map(k=>`<option value="${k}" ${p.category===k?"selected":""}>${CATS[k]}</option>`).join("")}</select></div>
- <div><label>بیج (اختیاری)</label><input id="e_badge" value="${esc(p.badge||"")}" placeholder="New / Best Seller / Premium"></div>
- <div><label>دستیابی</label><label class="switch"><input type="checkbox" id="e_instock" ${p.inStock!==false?"checked":""}><span class="slider"></span></label>
- <span class="mut">بند کریں تو ویب سائٹ پر ”ختم ہو گیا“ دکھے گا</span></div>
- <div><label>سیل قیمت (روپے)</label><input id="e_price" type="number" value="${p.price}" oninput="offText()"></div>
- <div><label>اصل قیمت (روپے)</label><input id="e_reg" type="number" value="${p.reg}" oninput="offText()"><div class="mut" id="offmsg"></div></div></div>
- <label>تفصیل</label><textarea id="e_desc" rows="3">${esc(p.desc||"")}</textarea>
- <label>رنگ — ہر رنگ کی اپنی تصویر (مقدار خالی چھوڑیں تو لامحدود، صفر لکھیں تو وہ رنگ ختم)</label>
- <div id="e_colors">${p.colors.map((c,x)=>colorRow(c,x)).join("")}</div>
- <br><button class="btn ghost" onclick="addColor()">+ رنگ شامل کریں</button>
- <label>اضافی تصاویر (گروپ تصویر وغیرہ)</label>
- <div>${(p.gallery||[]).map(g=>`<img src="../${esc(g)}" style="width:58px;height:66px;object-fit:cover;border-radius:11px;margin-inline-end:8px">`).join("")}
- <input type="file" accept="image/*" id="e_gallery" style="max-width:280px;display:inline-block"></div>
- <label>سائز اور مقدار</label>
- <div id="e_sizes">${p.sizes.map((s,x)=>`<div class="colorrow">
-   <input type="text" value="${esc(s.size)}" id="sz_${x}" style="max-width:110px" placeholder="سائز">
-   <input type="number" min="0" value="${s.stock}" id="st_${x}" style="max-width:130px"><span class="mut">مقدار</span>
-   <button class="btn ghost" onclick="rmSize(${x})">✕</button></div>`).join("")}</div>
- <br><button class="btn ghost" onclick="addSize()">+ سائز شامل کریں</button>
- <br><br><button class="btn red" onclick="saveProduct()">محفوظ کریں اور لائیو کریں</button>
- <button class="btn ghost" onclick="document.getElementById('editor').style.display='none'">منسوخ</button>
- <span id="savemsg"></span>`;
- offText();ed.scrollIntoView({behavior:"smooth"});
-}
-function colorRow(c,x){
- return `<div class="colorrow"><img src="${c.img?("../"+esc(c.img)):"../images/logo.jpg"}" id="cimg_${x}">
- <input type="text" id="cname_${x}" value="${esc(c.name)}" placeholder="رنگ کا نام">
- <input type="number" min="0" id="cstock_${x}" value="${c.stock===null||c.stock===undefined?"":c.stock}" placeholder="مقدار" style="max-width:110px">
- <input type="file" accept="image/*" id="cfile_${x}" style="max-width:230px">
- <button class="btn ghost" onclick="rmColor(${x})">✕</button></div>`;
-}
-function stashFiles(){editing.colors.forEach((c,x)=>{const f=($("#cfile_"+x)||{}).files?.[0];if(f)editing._files[x]=f});
- const g=($("#e_gallery")||{}).files?.[0];if(g)editing._files.gallery=g}
-function collect(){
- stashFiles();const p=editing;
- p.name=$("#e_name").value.trim();p.category=$("#e_cat").value;p.badge=$("#e_badge").value.trim();
- p.inStock=$("#e_instock").checked;
- p.price=+$("#e_price").value;p.reg=+$("#e_reg").value;p.desc=$("#e_desc").value.trim();
- p.colors=p.colors.map((c,x)=>({name:$("#cname_"+x).value.trim(),img:c.img,extra:c.extra||[],
-   stock:$("#cstock_"+x).value===""?null:Math.max(0,+$("#cstock_"+x).value)}));
- p.sizes=p.sizes.map((s,x)=>({size:$("#sz_"+x).value.trim(),stock:Math.max(0,+$("#st_"+x).value||0)}));
- return p;
-}
-function addColor(){collect();editing.colors.push({name:"",img:"",extra:[],stock:null});renderEditor()}
-function rmColor(x){collect();editing.colors.splice(x,1);
- const nf={};Object.keys(editing._files).forEach(k=>{if(k==="gallery")nf.gallery=editing._files.gallery;
-  else if(+k<x)nf[k]=editing._files[k];else if(+k>x)nf[+k-1]=editing._files[k]});editing._files=nf;renderEditor()}
-function addSize(){collect();editing.sizes.push({size:"",stock:50});renderEditor()}
-function rmSize(x){collect();editing.sizes.splice(x,1);renderEditor()}
-async function uploadPhoto(file,slug){
- const buf=await file.arrayBuffer();let bin="";const bytes=new Uint8Array(buf);
- for(let i=0;i<bytes.length;i+=8192)bin+=String.fromCharCode(...bytes.subarray(i,i+8192));
- const path="images/uploads/"+slug+"-"+Date.now()+".jpg";
- await gh("PUT","/contents/"+path,{message:"Admin photo upload: "+slug,content:btoa(bin)});
+function fileToB64(file){return new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(String(r.result).split(',')[1]);r.onerror=reject;r.readAsDataURL(file)})}
+function slug(s){return String(s||'photo').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'photo'}
+async function uploadPhoto(file,label){
+ const ext=(file.name.split('.').pop()||'jpg').toLowerCase().replace(/[^a-z0-9]/g,'')||'jpg';
+ const path='images/admin-'+Date.now()+'-'+slug(label)+'.'+ext;
+ await gh('/contents/'+path,{method:'PUT',body:JSON.stringify({message:'Admin photo upload: '+label,content:await fileToB64(file),branch:BRANCH})});
  return path;
 }
-async function saveProduct(){
- const p=collect(),msg=$("#savemsg");
- if(!p.name){msg.innerHTML='<span class="err">نام لکھیں۔</span>';return}
- msg.textContent="محفوظ ہو رہا ہے…";
+function soldOut(p){return p.active===false||p.inStock===false||!(p.sizes||[]).some(s=>Number(s.stock)>0)}
+function renderProducts(){
+ $('#productList').innerHTML=catalogue.products.map(p=>`<div class="product">
+ <img src="../${esc(p.colors?.[0]?.img||'')}" alt="">
+ <div><b>${esc(p.name)}</b> <span class="badge">${esc(p.category||'')}</span> ${soldOut(p)?'<span class="badge out">Out of Stock</span>':'<span class="badge">In Stock</span>'} ${p.placeholderPrice?'<span class="badge warn">Placeholder price</span>':''}
+ <div class="muted">${esc(p.code||'')} · Rs ${Number(p.price).toLocaleString()} ${p.reg?'/ <s>Rs '+Number(p.reg).toLocaleString()+'</s>':''} · ${(p.colors||[]).length} colours</div>
+ <div class="stockRows">${(p.sizes||[]).map((s,i)=>`<span class="stockBox"><b>${esc(s.size)}</b><button onclick="changeQty(${p.id},${i},-1)">−</button><input type="number" min="0" value="${Number(s.stock)||0}" onchange="setQty(${p.id},${i},this.value)"><button onclick="changeQty(${p.id},${i},1)">+</button></span>`).join('')}</div></div>
+ <div class="actions"><label class="switch"><input type="checkbox" ${p.inStock!==false?'checked':''} onchange="toggleStock(${p.id},this.checked)"> In stock</label>
+ <div class="row" style="margin-top:10px"><button class="btn alt" onclick="editProduct(${p.id})">Edit</button><button class="btn" onclick="publishStock(${p.id})">Publish Stock</button></div></div></div>`).join('')||'<p class="muted">No products yet.</p>';
+}
+async function changeQty(id,i,delta){const p=catalogue.products.find(x=>x.id===id);p.sizes[i].stock=Math.max(0,(Number(p.sizes[i].stock)||0)+delta);renderProducts()}
+async function setQty(id,i,value){const p=catalogue.products.find(x=>x.id===id);p.sizes[i].stock=Math.max(0,Number(value)||0);renderProducts()}
+async function publishStock(id){try{await publishCatalogue('Admin stock update');status('Stock published. The website will update in 1–2 minutes.')}catch(e){status(e.message,true)}}
+async function toggleStock(id,on){const p=catalogue.products.find(x=>x.id===id);p.inStock=on;renderProducts();try{await publishCatalogue('Admin stock toggle: '+p.name);status(p.name+(on?' marked in stock.':' marked out of stock.'))}catch(e){status(e.message,true)}}
+function colorRow(c={name:'',img:'',stock:null}){
+ const div=document.createElement('div');div.className='colorRow';
+ div.innerHTML=`<div><label>Colour name</label><input class="cName" value="${esc(c.name)}"></div>
+ <div><label>Photo</label><input class="cFile" type="file" accept="image/*"><input class="cImg" value="${esc(c.img)}" placeholder="Existing photo path"></div>
+ <div><label>Colour qty (blank = use sizes)</label><input class="cStock" type="number" min="0" value="${c.stock??''}"></div>
+ <button class="btn danger" type="button">Remove</button>`;
+ div.querySelector('button').onclick=()=>div.remove();return div;
+}
+function sizeRow(s={size:'',stock:50}){
+ const div=document.createElement('div');div.className='sizeRow';
+ div.innerHTML=`<div><label>Size</label><input class="sSize" value="${esc(s.size)}"></div><div><label>Quantity</label><input class="sStock" type="number" min="0" value="${Number(s.stock)||0}"></div><button class="btn danger" type="button">Remove</button>`;
+ div.querySelector('button').onclick=()=>div.remove();return div;
+}
+function openEditor(p){
+ $('#editorCard').classList.remove('hidden');
+ $('#editorTitle').textContent=p?'Edit Cap':'Add New Cap';
+ $('#fId').value=p?.id||'';$('#fName').value=p?.name||'';$('#fCode').value=p?.code||'';$('#fCategory').value=p?.category||'';$('#fBadge').value=p?.badge||'New';
+ $('#fPrice').value=p?.price??890;$('#fReg').value=p?.reg??1190;$('#fDesc').value=p?.desc||'';
+ $('#fActive').checked=p?p.active!==false:true;$('#fInStock').checked=p?p.inStock!==false:true;$('#fPlaceholder').checked=!!p?.placeholderPrice;
+ $('#colorRows').innerHTML='';(p?.colors?.length?p.colors:[{}]).forEach(c=>$('#colorRows').appendChild(colorRow(c)));
+ $('#sizeRows').innerHTML='';(p?.sizes?.length?p.sizes:[{size:'21',stock:50},{size:'22',stock:50},{size:'22.5',stock:50},{size:'23',stock:50}]).forEach(s=>$('#sizeRows').appendChild(sizeRow(s)));
+ editingGallery=[...(p?.gallery||[])];renderGallery();$('#galleryFiles').value='';
+ $('#deleteProduct').classList.toggle('hidden',!p);
+ $('#editorCard').scrollIntoView({behavior:'smooth'});
+}
+function renderGallery(){$('#galleryThumbs').innerHTML=editingGallery.map((src,i)=>`<span><img class="thumb" src="../${esc(src)}"><br><button class="btn danger" onclick="editingGallery.splice(${i},1);renderGallery()">Remove</button></span>`).join('')}
+function editProduct(id){openEditor(catalogue.products.find(p=>p.id===id))}
+$('#newProduct').onclick=()=>openEditor(null);
+$('#addColor').onclick=()=>$('#colorRows').appendChild(colorRow());
+$('#addSize').onclick=()=>$('#sizeRows').appendChild(sizeRow());
+$('#cancelEdit').onclick=()=>$('#editorCard').classList.add('hidden');
+$('#saveProduct').onclick=async()=>{
+ const btn=$('#saveProduct');btn.disabled=true;btn.textContent='Publishing…';
  try{
-  for(let x=0;x<p.colors.length;x++){
-   const f=p._files[x];
-   if(f){msg.textContent="تصویر اپ لوڈ ہو رہی ہے ("+p.colors[x].name+")…";
-    p.colors[x].img=await uploadPhoto(f,(p.code+"-"+p.colors[x].name).toLowerCase().replace(/[^a-z0-9]+/g,"-"));}
+  const name=$('#fName').value.trim();if(!name)throw new Error('Product name is required.');
+  const colors=[];
+  for(const row of document.querySelectorAll('.colorRow')){
+   const cname=row.querySelector('.cName').value.trim();if(!cname)continue;
+   let img=row.querySelector('.cImg').value.trim();const file=row.querySelector('.cFile').files[0];
+   if(file)img=await uploadPhoto(file,name+' '+cname);
+   if(!img)throw new Error('Add a photo for colour: '+cname);
+   const stock=row.querySelector('.cStock').value;
+   colors.push({name:cname,img,stock:stock===''?null:Number(stock)});
   }
-  if(p._files.gallery){msg.textContent="اضافی تصویر اپ لوڈ ہو رہی ہے…";
-   p.gallery=[...(p.gallery||[]),await uploadPhoto(p._files.gallery,p.code.toLowerCase()+"-gallery")];}
-  p.colors=p.colors.filter(c=>c.name&&c.img);
-  p.sizes=p.sizes.filter(s=>s.size);
-  if(!p.colors.length){msg.innerHTML='<span class="err">کم از کم ایک رنگ تصویر کے ساتھ چاہیے۔</span>';return}
-  if(!p.sizes.length){msg.innerHTML='<span class="err">کم از کم ایک سائز چاہیے۔</span>';return}
-  delete p.placeholderPrice;
-  const idx=p._idx,files=p._files;delete p._idx;delete p._files;
-  if(idx===null)DB.products.push(p);else DB.products[idx]=p;
-  if(await publish("Admin: save "+p.name)){renderList();
-   msg.innerHTML='<span class="ok">محفوظ ہو گیا ✓ ویب سائٹ پر ایک دو منٹ میں لائیو ہو جائے گا۔</span>';}
-  else{p._idx=idx;p._files=files}
- }catch(e){msg.innerHTML='<span class="err">'+esc(e.message)+'</span>'}
-}
-async function delProduct(i){
- if(!confirm(DB.products[i].name+" حذف کر دیں؟"))return;
- DB.products.splice(i,1);
- if(await publish("Admin: delete product"))renderList();
-}
+  if(!colors.length)throw new Error('Add at least one colour with a photo.');
+  for(const file of $('#galleryFiles').files)editingGallery.push(await uploadPhoto(file,name+' gallery'));
+  const sizes=[...document.querySelectorAll('.sizeRow')].map(r=>({size:r.querySelector('.sSize').value.trim(),stock:Number(r.querySelector('.sStock').value)||0})).filter(s=>s.size);
+  if(!sizes.length)throw new Error('Add at least one size.');
+  const id=$('#fId').value?Number($('#fId').value):Math.max(0,...catalogue.products.map(p=>p.id))+1;
+  const product={id,code:$('#fCode').value.trim(),name,category:$('#fCategory').value.trim(),badge:$('#fBadge').value.trim(),price:Number($('#fPrice').value)||0,reg:Number($('#fReg').value)||0,placeholderPrice:$('#fPlaceholder').checked,desc:$('#fDesc').value.trim(),active:$('#fActive').checked,inStock:$('#fInStock').checked,colors,gallery:editingGallery,sizes};
+  const ix=catalogue.products.findIndex(p=>p.id===id);
+  if(ix>=0)catalogue.products[ix]=product;else catalogue.products.push(product);
+  await publishCatalogue((ix>=0?'Admin edit: ':'Admin add: ')+name);
+  renderProducts();$('#editorCard').classList.add('hidden');
+  status(name+' published. The website will update in 1–2 minutes.');
+ }catch(e){status(e.message,true)}
+ btn.disabled=false;btn.textContent='Save & Publish';
+};
+$('#deleteProduct').onclick=async()=>{
+ const id=Number($('#fId').value),p=catalogue.products.find(x=>x.id===id);
+ if(!p||!confirm('Delete '+p.name+' from the website?'))return;
+ try{catalogue.products=catalogue.products.filter(x=>x.id!==id);await publishCatalogue('Admin delete: '+p.name);renderProducts();$('#editorCard').classList.add('hidden');status(p.name+' deleted and published.')}
+ catch(e){status(e.message,true);await loadCatalogue()}
+};
 function renderOrders(){
- const o=JSON.parse(localStorage.getItem("mmb_orders")||"[]");
- $("#olist").innerHTML=o.length?"<table><tr><th>آرڈر</th><th>گاہک</th><th>اشیا</th><th>کل رقم</th><th>صورتحال</th></tr>"+
- o.map((x,i)=>`<tr><td><b class="latin">${esc(x.number)}</b><br><span class="mut latin">${esc(x.at.slice(0,10))}</span></td>
- <td>${esc(x.name)}<br><span class="latin">${esc(x.phone)}</span><br><span class="mut">${esc(x.city)}</span></td>
- <td>${x.items.map(it=>`<span class="latin">${esc(it.name)} (${esc(it.color)}, ${esc(it.size)})</span> × ${it.qty}`).join("<br>")}</td>
- <td class="latin">Rs ${Number(x.total).toLocaleString()}</td>
- <td><select onchange="setStatus(${i},this.value)">${Object.keys(STATUS_UR).map(s=>`<option value="${s}" ${s===x.status?"selected":""}>${STATUS_UR[s]}</option>`).join("")}</select></td></tr>`).join("")+"</table>"
- :'<p class="mut">ابھی کوئی آرڈر نہیں۔</p>';
+ const orders=JSON.parse(localStorage.getItem('mmCapsOrders')||'[]');
+ $('#orders').innerHTML=orders.length?orders.slice().reverse().map(o=>`<div class="order"><b>${esc(o.number)}</b> · ${esc(o.status)} · Rs ${Number(o.total).toLocaleString()}<div class="muted">${esc(o.name)} · ${esc(o.phone)} · ${esc(o.city)}<br>${o.items.map(x=>esc(x.name)+' ('+esc(x.color)+', Size '+esc(x.size)+') × '+x.qty).join('<br>')}</div>
+ <label>Status</label><select onchange="updateOrder('${esc(o.number)}',this.value)">${['Pending','Confirmed','Shipped','Delivered','Cancelled'].map(s=>`<option ${s===o.status?'selected':''}>${s}</option>`).join('')}</select></div>`).join(''):'<p class="muted">No orders on this device yet.</p>';
 }
-function setStatus(i,v){const o=JSON.parse(localStorage.getItem("mmb_orders")||"[]");o[i].status=v;localStorage.setItem("mmb_orders",JSON.stringify(o))}
-if(sessionStorage.getItem("mmb_admin")==="1"&&token())showPanel();
-</script></body></html>
+function updateOrder(number,value){const orders=JSON.parse(localStorage.getItem('mmCapsOrders')||'[]');const o=orders.find(x=>x.number===number);if(o)o.status=value;localStorage.setItem('mmCapsOrders',JSON.stringify(orders));renderOrders()}
+function showApp(){$('#loginCard').classList.add('hidden');$('#app').classList.remove('hidden');tokenState();loadCatalogue()}
+if(sessionStorage.getItem('mmCapsAdmin')==='1')showApp();
+</script>
+</body></html>

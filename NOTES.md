@@ -1,9 +1,8 @@
-# Caps portal notes (29 Dec 2026)
-- Repo: nazeerburhani/mm-brothers-caps (public). Live: http://nazeerahmad.me/mm-brothers-caps/ (GitHub Pages; account custom domain). Admin: /admin/
-- Admin password set by Muse, reported to owner via parent agent (hash only in code).
-- Admin publishing = GitHub Contents API commits (owner pastes fine-grained token once, repo-only, Contents RW; saved in his browser).
-- Vercel team nazeerburhanis-projects is fair-use BLOCKED (402) — no Vercel project/Blob possible there. MM Perfumes API team (MMPERFUMES) not accessible from here. No Cloudflare token available.
-- Orders currently device-local (localStorage) + tracking same device. Central orders need backend (unblocked Vercel / Cloudflare Pages+KV / Supabase).
-- Buraq + Nishat prices are PLACEHOLDERS Rs 890/1190 (placeholderPrice:true) — owner to confirm, fix in admin.
-- Test upload verified end-to-end 29 Dec (photo+colour live, then removed). Remote products.json formatting may differ from local; before next gh_push_repo.py push, align local parent tree with remote tree.
-- 29 Dec upgrade: Urdu RTL premium storefront, category filters (band/classic/patterned/royal/quilted/embroidered), admin stock manager (per-size qty +/-/direct, in/out toggle, low-stock filter, colour stock, add size/colour/gallery upload). ALL Flow/AI photos REMOVED (36 files); catalogue now owner's originals only: 17 products, 70 colours, 90 photos (59 primary + 9 second shots + 9 group + Buraq 7 + Nishat 6). Geometric/Quilted Top/Wave back in with originals; Dotted still out (no photo). Unnamed fine-zigzag added as "Fine Zigzag" placeholder price/name pending owner. Buraq/Nishat placeholder Rs 890/1190 still. Orders device-local; stock does NOT auto-decrement on order (no backend/token on customer device) — admin adjusts manually.
+# Caps portal notes
+
+- 29 Dec 2026 owner correction: English storefront with only the top strip in Urdu; clean order header, hero, categories/filter, products, delivery, tracking, footer.
+- Catalogue contains only the owner's 13 photos sent 29 Dec: Buraq Cap (6 colours + group) and Nishat Cap (5 colours + group). Older designs/photos removed from the catalogue and repository tree.
+- Buraq and Nishat prices remain placeholders at Rs 890 / Rs 1,190 until the owner gives real prices.
+- Admin password is unchanged; only its SHA-256 hash is in the admin page.
+- Admin publishing currently uses a GitHub publishing key saved once in the owner's browser. Backend routes checked 29 Dec: Vercel team resource creation blocked (402 fair use), Cloudflare connector not connected, Supabase has only a saved website login and no Management API credential available to this agent, Lovable/Replit/Zapier not connected. A backend is still needed for password-only publishing, central orders and automatic stock decrement.
+- Orders are device-local until a backend is wired.
