@@ -1,1 +1,160 @@
-{"currency":"PKR","products":[{"active":true,"badge":"New","category":"Pleated","code":"MM-01","colors":[{"img":"images/buraq-mendi-green.jpg","name":"Mendi green","stock":null},{"img":"images/buraq-white.jpg","name":"White","stock":null},{"img":"images/buraq-black.jpg","name":"Black","stock":null},{"img":"images/buraq-silver-gray.jpg","name":"Silver gray","stock":null},{"img":"images/buraq-blue.jpg","name":"Blue","stock":null},{"img":"images/buraq-skin.jpg","name":"Skin","stock":null}],"desc":"A structured cap with a finely pleated top and a clean stitched side band. Choose your colour and size below.","gallery":["images/buraq-group.jpg"],"id":1,"inStock":true,"name":"Buraq Cap","placeholderPrice":true,"price":890,"reg":1190,"sizes":[{"size":"21","stock":50},{"size":"22","stock":50},{"size":"22.5","stock":50},{"size":"23","stock":50}]},{"active":true,"badge":"New","category":"Band","code":"MM-02","colors":[{"img":"images/nishat-navy.jpg","name":"Navy","stock":null},{"img":"images/nishat-mendi.jpg","name":"Mendi","stock":null},{"img":"images/nishat-chocolate-brown.jpg","name":"Chocolate brown","stock":null},{"img":"images/nishat-black.jpg","name":"Black","stock":null},{"img":"images/nishat-grey.jpg","name":"Grey","stock":null}],"desc":"A smooth-top cap finished with a diamond-pattern lower band and neat double stitching. Choose your colour and size below.","gallery":["images/nishat-group.jpg"],"id":2,"inStock":true,"name":"Nishat Cap","placeholderPrice":true,"price":890,"reg":1190,"sizes":[{"size":"21","stock":50},{"size":"22","stock":50},{"size":"22.5","stock":50},{"size":"23","stock":50}]}],"store":"MM Brothers Islamic Caps"}
+{
+ "currency": "PKR",
+ "products": [
+  {
+   "active": true,
+   "badge": "New",
+   "category": "Pleated",
+   "code": "MM-01",
+   "colors": [
+    {
+     "img": "images/buraq-mendi-green.jpg",
+     "name": "Mendi green",
+     "stock": null
+    },
+    {
+     "img": "images/buraq-white.jpg",
+     "name": "White",
+     "stock": null
+    },
+    {
+     "img": "images/buraq-black.jpg",
+     "name": "Black",
+     "stock": null
+    },
+    {
+     "img": "images/buraq-silver-gray.jpg",
+     "name": "Silver gray",
+     "stock": null
+    },
+    {
+     "img": "images/buraq-blue.jpg",
+     "name": "Blue",
+     "stock": null
+    },
+    {
+     "img": "images/buraq-skin.jpg",
+     "name": "Skin",
+     "stock": null
+    }
+   ],
+   "desc": "A structured cap with a finely pleated top and a clean stitched side band. Choose your colour and size below.",
+   "gallery": [
+    "images/buraq-group.jpg"
+   ],
+   "id": 1,
+   "inStock": true,
+   "name": "Buraq Cap",
+   "placeholderPrice": true,
+   "price": 890,
+   "reg": 1190,
+   "sizes": [
+    {
+     "size": "21",
+     "stock": 50
+    },
+    {
+     "size": "22",
+     "stock": 50
+    },
+    {
+     "size": "22.5",
+     "stock": 50
+    },
+    {
+     "size": "23",
+     "stock": 50
+    }
+   ]
+  },
+  {
+   "active": true,
+   "badge": "New",
+   "category": "Band",
+   "code": "MM-02",
+   "colors": [
+    {
+     "img": "images/nishat-navy.jpg",
+     "name": "Navy",
+     "stock": null
+    },
+    {
+     "img": "images/nishat-mendi.jpg",
+     "name": "Mendi",
+     "stock": null
+    },
+    {
+     "img": "images/nishat-chocolate-brown.jpg",
+     "name": "Chocolate brown",
+     "stock": null
+    },
+    {
+     "img": "images/nishat-black.jpg",
+     "name": "Black",
+     "stock": null
+    },
+    {
+     "img": "images/nishat-grey.jpg",
+     "name": "Grey",
+     "stock": null
+    }
+   ],
+   "desc": "A smooth-top cap finished with a diamond-pattern lower band and neat double stitching. Choose your colour and size below.",
+   "gallery": [
+    "images/nishat-group.jpg"
+   ],
+   "id": 2,
+   "inStock": true,
+   "name": "Nishat Cap",
+   "placeholderPrice": true,
+   "price": 890,
+   "reg": 1190,
+   "sizes": [
+    {
+     "size": "21",
+     "stock": 50
+    },
+    {
+     "size": "22",
+     "stock": 50
+    },
+    {
+     "size": "22.5",
+     "stock": 50
+    },
+    {
+     "size": "23",
+     "stock": 50
+    }
+   ]
+  },
+  {
+   "id": 999,
+   "code": "TEST",
+   "name": "Admin Test Cap",
+   "category": "Pleated",
+   "badge": "Test",
+   "price": 100,
+   "reg": 200,
+   "placeholderPrice": true,
+   "desc": "Temporary admin verification product.",
+   "active": true,
+   "inStock": true,
+   "colors": [
+    {
+     "name": "White",
+     "img": "images/admin-test-cap.jpg",
+     "stock": null
+    }
+   ],
+   "gallery": [],
+   "sizes": [
+    {
+     "size": "22",
+     "stock": 5
+    }
+   ]
+  }
+ ],
+ "store": "MM Brothers Islamic Caps"
+}
